@@ -31,3 +31,13 @@ Since the automated path is blocked, a human click list of the 78 remaining acco
 ## 5. @mi_cabron identity note (Anik's question, 23:27 PT)
 
 The handle was Micah Brown's per Lewis Richards's 2013 captions pairing name+handle (42+ appearances, 2012–13), but the account at the handle today is an empty shell (0/0, no bio/posts) — abandoned/wiped or lapsed and re-registered. Micah's live account is @micahbrown, already followed. Anik's response: "yea lew does stuff wrong all the time" — recorded: Lew-caption-sourced identifications stay attribution-grade, not gospel (extending the standing song-title rule).
+
+## 6. Engagement loop + bio-DM scale-up (Anik: "yeah do both")
+
+- Daily job `orbit-engagement-daily` created (goal-owned; first run Sun 2026-11-29 ~11:00 PT; delivers to the studio side chat): reads the orbit scanner + feed/stories tray, amplifies up to 2 shows/releases/day to the studio story with approval cards, replies fast to comments and DMs, stops all writes on any block signal, one-line digest. Note: the Instagram connector has no like/comment-on-others'-posts command, so the loop runs on story amplification + fast replies (told to Anik).
+- Bio-DM scale-up handed to the studio side chat (its encyclopedia lane): batches of ~10 acts/day across the full catalog, replies archived, no double-DMs to tonight's wave.
+
+## 7. Per-act logs + milestone tracking + networking suggestions (Anik, 23:48 PT)
+
+- Built `files/act-logs/` — one log per act for all 148 orbit acts (471 milestones seeded from the catalog, shows registry, testimonial bank, DM archive, follow audit), plus INDEX.md; structured data in `hidden_files/act_milestones.json`; builder script `hidden_files/build_act_logs.py`.
+- First networking pass: `files/networking-suggestions-2026-11-28.md` — 163 graph-evidenced connection suggestions (shared members, shared bills) + 28 acts with upcoming shows as amplification/intro candidates.

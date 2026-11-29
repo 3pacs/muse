@@ -1,0 +1,6922 @@
+{
+ "17th-street-records": {
+  "name": "17th Street Records",
+  "art_id": null,
+  "handle": "17thstreet",
+  "members": [
+   "Lewis Richards",
+   "Anik Dang",
+   "Mic De La Torre",
+   "Chris Tinoco"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "The studio itself and its team (1001 W 17th St, Costa Mesa). Handles kept: @17thstreet IG, @17thStRecords YT, FB /17thstreetmusic. FULL PASS 2026-11-21: Additional studio Instagram handle in active use: @17thstreetrecording (Lewis Richards's studio account) \u2014 Dubbest's Feb 2025 post tags @17thstreetrecording for a session at 17th Street Recording; people.json also lists it as Lewis Richards's IG. ",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "17th-street-dub-posse": {
+  "name": "17th Street Dub Posse",
+  "art_id": null,
+  "handle": "17thstreetdubposse",
+  "members": [],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Studio project confirmed 2026-11-16 as the act from the May 2025 studio video (@17thstreetdubposse, \"HB DUB CLUB\"); billed live with Lukup Apr 2026. Membership NOT named in any source: F!sh, Dread Kennedy, Rootikal Youth, Reece Richards and Lukup are association only, not members. FULL PASS 2026-11-21: an Instagram account @17thstreetdubposse (posting as HB DUB CLUB) carries the 17TH STREET DUB PO",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Followed by @17thstreet",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "80-proof": {
+  "name": "80 Proof",
+  "art_id": "ART-169",
+  "handle": "80proofmusic",
+  "members": [
+   "Alex Williamson",
+   "Chris Paniagua",
+   "Daniel Cooper",
+   "Evan Manriquez",
+   "Joel Catello",
+   "John Matthew",
+   "John Ortiz",
+   "Aubrey Rivera",
+   "Sean Fleming",
+   "Alexander Williamson"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "2013 debut album 'Turn Up the Sound' produced by Lewis Richards at the studio, press-corroborated. No individual members named in sources. FULL PASS 2026-11-21: Registry's 7th member is corroborated: Bandsintown's member list names John Matthew - Bass alongside Alex Williamson, Evan Manriquez, Daniel Cooper, Chris Paniagua, Joel Catello \u2014 so the Daily Titan six vs registry seven is a lineup-era di",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Followed by @17thstreet",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "arise-roots": {
+  "name": "Arise Roots",
+  "art_id": "ART-047",
+  "handle": "ariseroots",
+  "members": [
+   "Karim Israel",
+   "Capleton",
+   "Lutan Fyah",
+   "Rick Jam",
+   "Nattali Rize",
+   "Turbulence",
+   "Todd Johnson",
+   "Robert Sotelo",
+   "Rodolfo Covarrubias",
+   "Chris Brennan",
+   "Hashim Russell",
+   "Ron Montoya",
+   "Blake Colie",
+   "Angel Salgado",
+   "Winston Peters"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'Rootsman Town' feat. Capleton; the band thanked 17th Street for bringing it to life. Arise Roots 5.0 in progress Jan 2026. Deep dive 2026-11-21: \"Be Like You\" (with Dezarie) released Oct 9, 2026 (not November) \u2014 third preview of the upcoming Ineffable Records album; video https://www.youtube.com/watch?v=5qRIFxwtJG4. Past shows: Oct 23, 2026 SLO Brew Live; Oct 24 Stonies Taphouse, Salinas; Nov 7 B",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "also special shout out to our sound engineer Lewis Richards of @17thstreetrecordings",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Costa Concentrates": [
+     "Karim Israel"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "ballyhoo": {
+  "name": "Ballyhoo!",
+  "art_id": null,
+  "handle": "ballyhoorocks",
+  "members": [
+   "Donald Spangler",
+   "Howi Spangler",
+   "Mike Bush",
+   "Nick Lucera",
+   "Scott Vandrey",
+   "Josh Farley",
+   "J.R. Gregory",
+   "Cassius King",
+   "Sebastian Tenorio-Vallejo"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). 24 upcoming shows in tour_dates.json (retrieved 2026-11-16). No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-18",
+    "type": "show",
+    "detail": "Ozark Music Hall, Fayetteville, AR",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-19",
+    "type": "show",
+    "detail": "The Backyard Bar Stage and Grill, Waco, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "show",
+    "detail": "Aztec Theatre, San Antonio, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-22",
+    "type": "upcoming",
+    "detail": "Old Rock House, St. Louis, MO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-22",
+    "type": "upcoming",
+    "detail": "Old Rock House (@oldrockhousestl), St Louis, MO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-23",
+    "type": "upcoming",
+    "detail": "Beer City Music Hall, Oklahoma City, OK",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-27",
+    "type": "upcoming",
+    "detail": "Launchpad, Albuquerque, NM",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "upcoming",
+    "detail": "Crescent Ballroom, Phoenix, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-29",
+    "type": "upcoming",
+    "detail": "Music Box, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "The Observatory, Santa Ana, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-31",
+    "type": "upcoming",
+    "detail": "Fremont Theater, San Luis Obispo, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-02",
+    "type": "upcoming",
+    "detail": "Golden State Theatre, Monterey, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-04",
+    "type": "upcoming",
+    "detail": "Cornerstone Craft Beer & Live Music, Berkeley, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-05",
+    "type": "upcoming",
+    "detail": "Goldfield Trading Post Roseville, Roseville, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-06",
+    "type": "upcoming",
+    "detail": "The Alpine, Reno, NV",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-07",
+    "type": "upcoming",
+    "detail": "Soundwell, Salt Lake City, UT",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-09",
+    "type": "upcoming",
+    "detail": "Mesa Theater, Grand Junction, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-11",
+    "type": "upcoming",
+    "detail": "Aggie Theatre, Fort Collins, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-12",
+    "type": "upcoming",
+    "detail": "Cervantes' Masterpiece Ballroom & Cervantes' Other Side, Denver, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-13",
+    "type": "upcoming",
+    "detail": "Black Sheep, Colorado Springs, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-26",
+    "type": "upcoming",
+    "detail": "Tally Ho Theater, Leesburg, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-04",
+    "type": "upcoming",
+    "detail": "Bowstring Burgers and Brewyard, Wilmington, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-05",
+    "type": "upcoming",
+    "detail": "Neighborhood Theatre, Charlotte, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-06",
+    "type": "upcoming",
+    "detail": "Windjammer, Isle of Palms, SC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-10",
+    "type": "upcoming",
+    "detail": "Port of Miami, Miami, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "cali-conscious": {
+  "name": "Cali Conscious",
+  "art_id": null,
+  "handle": "caliconscious",
+  "members": [
+   "Brad Zell",
+   "Chase Carls",
+   "Daniel Tello",
+   "Dig Gbye",
+   "Glenn Holdaway",
+   "Ian Foreman",
+   "Jason Sandoval",
+   "Justin Ratowsky",
+   "Michael Belk",
+   "Ryan Kordich",
+   "Justin Taylor Ratowsky",
+   "Diogba Eric Gbye"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Session-likely batch act confirmed by the user 2026-11-13 as actual studio work. No members named in sources. FULL PASS 2026-11-21: 'One Love For You' and 'Grateful' - the two documented Lewis Richards / 17th Street songs in acts.json - are tracks 3 and 7 respectively of the Avocado album (2019), per the Deezer Avocado tracklist. This places the studio-tied songs ON the Avocado LP tracklist; it do",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Originalites": [
+     "Daniel Tello",
+     "Michael Belk"
+    ],
+    "South Swell Syndicate": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Tunnel Vision": [
+     "Jason Sandoval"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "capital-dub": {
+  "name": "Capital Dub",
+  "art_id": null,
+  "handle": "capital_dub_",
+  "members": [
+   "Doah",
+   "King Yellowman",
+   "Ben Davidson",
+   "Alex Headley",
+   "Rory McFarland",
+   "Mike Alexander",
+   "Braeden Rhinehart",
+   "Naaman Rodriguez",
+   "Benjamin Peter Davidson",
+   "Michael Gage Alexander",
+   "Rory James McFarland",
+   "Braeden Lars Rhinehart",
+   "Doah Lee"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tracked 11 songs live at the studio in one Sunday session, Sep 2022. 'Gunman' feat. Shakamon trailed as next single. Oct 2026: announced a release streaming everywhere (Oct 27 post; title not captured in the excerpt \u2014 unverified which record), played SeaLegs with Nice & Swell (a joint 'Nice&Dub' set) and Garden Amp (Oct 12). Live IG handle is @capital_dub_; @capitaldub is dead. Deep dive 2026-11-2",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Followed by @17thstreet",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Doah's Daydream": [
+     "Doah",
+     "Doah Lee"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "chef-special": {
+  "name": "Chef'Special",
+  "art_id": null,
+  "handle": "chefspecialmusic",
+  "members": [
+   "Guido Joseph",
+   "Jan Derks",
+   "Joshua Nolet",
+   "Wouter Heeren",
+   "Wouter Jerry Prudon"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Dutch band that made music at the studio with Stan Frazier in 2015; track title unnamed. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "common-kings": {
+  "name": "Common Kings",
+  "art_id": null,
+  "handle": "commonkings",
+  "members": [
+   "Fiji",
+   "Sasualei Maliga",
+   "Taumata Grey",
+   "Ivan Kirimaua",
+   "Jerome Taito"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Came in and performed the Junior Seau tribute with Fiji, filmed live at 17th Street (user, 2026-11-13). No individual members named in sources. YouTube link is the tribute video (Fiji & Common Kings) from track_links_master.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-01-09",
+    "type": "upcoming",
+    "detail": "Agua Caliente Casino Resort & Spa, Rancho Mirage, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "Thunder Valley Casino Resort, Lincoln, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-20",
+    "type": "upcoming",
+    "detail": "Muckleshoot Casino Resort, Auburn, WA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "Vinoy Park, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "Tempe Beach Park, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-04",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [
+    "Fortunate Youth",
+    "J Boog",
+    "Pepper",
+    "Rebelution",
+    "Slightly Stoopid",
+    "Stick Figure",
+    "Through The Roots"
+   ],
+   "worked_with": []
+  }
+ },
+ "costa-concentrates": {
+  "name": "Costa Concentrates",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Todd",
+   "Aaron Tufono",
+   "Dread Kennedy",
+   "Opie Ortiz",
+   "Karim Israel",
+   "Marlon Asher",
+   "Todd Charles Tremayne",
+   "Aaron Thomas Loimata Tufono",
+   "Marlon Samuel Dane Sobers"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Cannabis company run by Todd; sponsor/EP entity, NOT a performing act. Costa Concentrates EP released Jan 10, 2025. OWNER UPDATE (Anik, 2026-11-21): Costa Concentrates released the Stick Figure dub that came out of the March 2014 studio session \u2014 release not located in commercial sources; logged on Anik's statement. FULL PASS 2026-11-21: Lewis Richards is a printed COMPOSER on all five Costa Conce",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Arise Roots": [
+     "Karim Israel"
+    ],
+    "Long Beach Dub Allstars": [
+     "Opie Ortiz"
+    ],
+    "Fluid Foundation": [
+     "Marlon Asher"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "dirty-heads": {
+  "name": "Dirty Heads",
+  "art_id": "ART-001",
+  "handle": "dirtyheads",
+  "members": [
+   "Dustin Bushnell",
+   "Jared Watson",
+   "Jon Olazabal",
+   "Matt Ochoa",
+   "Matisyahu",
+   "Ky-Mani Marley",
+   "David Foral",
+   "Shawn Hagood"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Billed studio work. Studio Page: 'Spread Too Thin' recorded and mixed at 17th Street; Lewis co-recorded, produced and mixed 'Lay Me Down' there. Matisyahu guested at their sessions (user 'i think'); Ky-Mani Marley's track was mixed remotely \u2014 he never came in.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-03",
+    "type": "upcoming",
+    "detail": "McMenamins Crystal Ballroom, Portland, OR",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-08",
+    "type": "upcoming",
+    "detail": "Aragon Ballroom, Chicago, IL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "upcoming",
+    "detail": "Thunder Valley Casino Resort, Lincoln, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-29",
+    "type": "upcoming",
+    "detail": "Hollywood Casino at Charles Town Races, Charles Town, WV",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [
+    "Slightly Stoopid"
+   ],
+   "worked_with": []
+  }
+ },
+ "doah-s-daydream": {
+  "name": "Doah's Daydream",
+  "art_id": null,
+  "handle": "doahsdaydream",
+  "members": [
+   "Doah",
+   "Rabbi Cultjah",
+   "Cristian Valdez",
+   "Doah Lee",
+   "Chris Libera",
+   "PJ Sweeny",
+   "Doug Shaffer",
+   "Peter Merritt",
+   "Ru Ramos",
+   "Ian McIssac",
+   "Josh Summerford"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Doah (of Capital Dub)'s project; '1 Love' finished at the studio in 2023.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Capital Dub": [
+     "Doah",
+     "Doah Lee"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "dubbest": {
+  "name": "Dubbest",
+  "art_id": null,
+  "handle": "dubbestmusic",
+  "members": [
+   "Dan Kelly",
+   "Nathan Aurora",
+   "Ryan Thaxter",
+   "Andrew MacKenzie",
+   "Cory Mahoney",
+   "Sean Craffey",
+   "Kyle Hancock",
+   "Dimitri Giannoulis",
+   "Ryan Nolan Thaxter",
+   "Andrew Thomas MacKenzie",
+   "Cory James Mahoney",
+   "Kyle Everett Hancock",
+   "Sean Michael Craffey"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Studio sessions 2022\u20132024; five songs made at 17th Street in 2025. 'Right Your Wrongs' (May 2023) and 'Slow Burn' engineered by Lewis Richards. No band members named in sources. Deep dive 2026-11-21: Slow Burn EP (Feb 28, 2025, 12 tracks) \u2014 Shazam credits Lewis Richards as Engineer on \"Slow Burn (with Dan Kelly)\"; Rootfire (Jul 2024) prints Thaxter stating Lewis produced Slow Burn at 17th Street \u2014",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-31",
+    "type": "upcoming",
+    "detail": "The Sound, Del Mar, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-06",
+    "type": "upcoming",
+    "detail": "Garden Amp, Garden Grove, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Big up Lewis at @17thstreetrecording for always making the vibe nice.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Jahtiva": [
+     "Cory Mahoney"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "ease-up": {
+  "name": "Ease Up",
+  "art_id": "ART-035",
+  "handle": "easeupmusic",
+  "members": [
+   "Nathan Ledgerwood",
+   "Rico De Gallo",
+   "Justin Iannelli",
+   "Darryl Brown",
+   "Will \"Eye Bee\"",
+   "Mark Nakamura",
+   "Rico Estrada"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "User named Ease Up among the studio's worked-with acts 2026-11-13. Sessions with no release named: Oct 2010 tracks with Lewis; Apr 2012 studio week; Mar 2020 'EASE UP in the studio' post. The Apr 27, 2012 'With You' Take Away Show video is on the studio's YouTube channel. UNKNOWN (no credit evidence either way): The Ease Up EP (2009), Return to Sender EP (2019), the two Feb 2024 remix singles. FUL",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Tomorrow's Bad Seeds": [
+     "Rico De Gallo",
+     "Justin Iannelli"
+    ],
+    "Hazmatt": [
+     "Darryl Brown"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "elated": {
+  "name": "Elated",
+  "art_id": null,
+  "handle": "elatedtheband",
+  "members": [],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'Rise' pre-production with Lewis Richards at the studio, May 2025; album coming. No members named in sources. Gap-fill 2026-11-21: IG @elatedtheband verified (their own account; a member wears a 17th Street sign tee in the Oct 2025 group photo). Spotify bio matches the OC SoCal-reggae act in pre-production with Lewis. Member names still not located.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "fayuca": {
+  "name": "Fayuca",
+  "art_id": null,
+  "handle": "fayuca",
+  "members": [
+   "Gabo",
+   "Rafael Ruiz",
+   "David Pineda",
+   "Prichard Pearce",
+   "Enrique Naranjo",
+   "Gabriel Solorzano",
+   "Francisco Javier Carballo (Cisco Carballo)",
+   "Rafael Ruiz Jr"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Gabo's own 2026 post named the Lewis Richards / Stoney Eye dub remix of 'Valiente So\u00f1ador' made at 17th Street.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "upcoming",
+    "detail": "KJ's Neighborhood Bar, Ventura, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-13",
+    "type": "upcoming",
+    "detail": "The Venice West, Venice Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-17",
+    "type": "upcoming",
+    "detail": "The YardShow (Lucky's), Phoenix, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida (festival), FL",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "fluid-foundation": {
+  "name": "Fluid Foundation",
+  "art_id": null,
+  "handle": "fluidfoundationmusic",
+  "members": [
+   "Kevin Offitzer",
+   "Kat Hall",
+   "Kyle McDonald",
+   "Pato Banton",
+   "Rob Eldon",
+   "Nick Papageorge",
+   "Tiki Tyler",
+   "Nathan Arriola",
+   "Shaun Dubick",
+   "Tony Saenz",
+   "Nick Dell",
+   "Junior Keith",
+   "Ian Foreman",
+   "Marlon Asher",
+   "Brandon Baker",
+   "Micah Brown"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'Slo Ryde' recorded and produced by Lewis Richards at the studio, released on Lucent/UMG May 2018; album 'Flowing' also recorded there (Surf Roots corroboration, May 2026). No core members named in sources. Cross-batch note (sweep batch 02, 2026-11-21): 'The Rush' (feat. Kaleo Wassman) on Slo Ryde (2018) was 'recorded with producer Lew Richards at 17th Street Recording Studio in Costa Mesa, CA' (T",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Ian Foreman"
+    ],
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Costa Concentrates": [
+     "Marlon Asher"
+    ],
+    "Stick Figure": [
+     "Kevin Offitzer"
+    ],
+    "Slightly Stoopid": [
+     "Kyle McDonald"
+    ],
+    "Papafish": [
+     "Nick Papageorge"
+    ],
+    "Natural Vibrations": [
+     "Tony Saenz"
+    ],
+    "Stone Ave Revue": [
+     "Micah Brown"
+    ],
+    "Iration": [
+     "Micah Brown"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "fortunate-youth": {
+  "name": "Fortunate Youth",
+  "art_id": "ART-004",
+  "handle": "fortunateyouth310",
+  "members": [
+   "Dan Kelly",
+   "Travis Walpole",
+   "Jered Drasko",
+   "Corey Draskovich",
+   "Jared Segawa",
+   "Greg Gelb",
+   "Revelation Kalauli",
+   "Jered Draskovich",
+   "Ryan Gonzales",
+   "Myles Poydras",
+   "Sam Mandelbaum",
+   "Joey Muraoka",
+   "Evan Hein",
+   "Jordan D. Rosenthal"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lewis co-produced and mixed 'Irie State of Mind'; 'Don't Think Twice' (2015) recorded at the studio (sessions Jan 7\u201310, 2015). ROUND 2 (2026-11-22): ITEM CLOSED by the round-1 merge: the registry now carries the full current sextet \u2014 Dan Kelly, Travis Walpole, Jered Draskovich (spelling corrected from 'Jered Drasko'), Corey Draskovich, Greg Gelb, Revelation Kalauli \u2014 per Wikipedia + Red Light Mana",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-01",
+    "type": "upcoming",
+    "detail": "Fremont Country Club, Las Vegas, NV",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "upcoming",
+    "detail": "VOLTA \u2014 online virtual show (multi-view livestream), Online",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "Thunder Valley Casino Resort, Lincoln, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-05",
+    "type": "upcoming",
+    "detail": "GARDEN AMP, Garden Grove, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-06",
+    "type": "upcoming",
+    "detail": "GARDEN AMP, Garden Grove, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-12",
+    "type": "upcoming",
+    "detail": "Vinoy Park, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "Tempe Beach Park, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona (festival), AZ",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Rebel Shakedown": [
+     "Travis Walpole"
+    ],
+    "Seedless": [
+     "Travis Walpole"
+    ],
+    "Hirie": [
+     "Joey Muraoka"
+    ]
+   },
+   "co_billed_with": [
+    "Common Kings",
+    "KBong",
+    "Through The Roots"
+   ],
+   "worked_with": []
+  }
+ },
+ "happy-tank": {
+  "name": "Happy Tank",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Adrian Young",
+   "Zack Walters",
+   "Todd Forman",
+   "Mason Young",
+   "Alex Vo",
+   "James Kee",
+   "Matt Brien",
+   "Mic Dangerously (Mike 'Mic Dangerously' de la Torre)",
+   "Kris Jackson ('Nature Boy')",
+   "Zackary Paul Walters",
+   "Todd Andrew Forman",
+   "Kevin Miso"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Album sessions at the studio in 2017; album finished at the studio. No members named in sources. FULL PASS 2026-11-21: THE MISSING ALBUM IS FOUND: the 2017 studio album is 'U-F-uhO' (styled 'UF uh O' on streaming), Happy Tank's debut 11-track record, announced by The Pier for release March 16 (2018 per JioSaavn album data and Todd Forman's discography, which lists '2018, UF uh O, Happy Tank'), wit",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Jelly of the Month Club": [
+     "Adrian Young",
+     "Todd Forman",
+     "James Kee"
+    ],
+    "Long Beach Dub Allstars": [
+     "Todd Forman"
+    ],
+    "Sublime with Rome": [
+     "Todd Forman"
+    ],
+    "Burritos": [
+     "Alex Vo"
+    ],
+    "The Outriders": [
+     "Alex Vo"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "headshine": {
+  "name": "Headshine",
+  "art_id": "ART-013",
+  "handle": "headshine",
+  "members": [
+   "Jamey Dekofsky",
+   "RAS",
+   "Nick Sabia"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Full-length album 'Best We Will Ever Find' recorded at the studio, released 2026; 'Good Deeds are Awesome' also recorded there with Lewis Richards. Deep dive 2026-11-21: full 12-track vinyl list for Best We'll Ever Find (Best We'll Ever Find \u00b7 Good Deeds Are Awesome \u00b7 All Good Things Come To You \u00b7 Your Smile Lights Me Up \u00b7 Music Gives Us Wings \u00b7 That's How We Do It In Cali \u00b7 Trust The Vibes \u00b7 One ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-26",
+    "type": "upcoming",
+    "detail": "Barrelhouse Brewing, Fresno, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Lew helped discover Headshine and has also recorded the @dirtyheads & more cool artists.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "They said it may be Headshine's best music and are now making it into a record thanks to legend Lewis Richards.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Sunspots": [
+     "Jamey Dekofsky"
+    ],
+    "Roots of Mine": [
+     "Nick Sabia"
+    ],
+    "South Swell Syndicate": [
+     "Nick Sabia"
+    ],
+    "Rebel Shakedown": [
+     "Nick Sabia"
+    ],
+    "The Goodies": [
+     "Nick Sabia"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "herb-n-life": {
+  "name": "Herb N' Life",
+  "art_id": null,
+  "handle": "herbnlife",
+  "members": [
+   "Cisco Carballo",
+   "Johnny Maurer",
+   "Samuel Edwards",
+   "Adrian",
+   "David Moore",
+   "Adrian A. Valenzuela",
+   "Arian Valenzuela"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Debut album 'The Blue Album' (Oct 2022) mapped to the studio, incl. 'Left Alone Dub' remix and 'Mickeys', cut there with Shakamon. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-27",
+    "type": "show",
+    "detail": "The Hot Chick, Scottsdale, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Vera Groove": [
+     "Johnny Maurer"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "hirie": {
+  "name": "Hirie",
+  "art_id": null,
+  "handle": "hiriemusic",
+  "members": [
+   "Andrew McKee",
+   "Andy Flores",
+   "Blaine Dillinger",
+   "Chris Del Camino",
+   "Chris Hampton",
+   "Hirie",
+   "Joey Muraoka",
+   "Matt Benoit",
+   "Daniel Rodriguez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). 1 upcoming show in tour_dates.json (retrieved 2026-11-16). No members named in sources. FULL PASS 2026-11-21: No studio tie claimed or found \u2014 consistent with the tasking: nothing in the sources reviewed (Wikipedia-derived bios, Monster Energy, Bandsintown, Viberate) connects HIRIE to 17th Street or Lewis Richards; her first album is instead credited in her own podc",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-03-14",
+    "type": "upcoming",
+    "detail": "Vinoy Park, St. Petersburg, FL, United States",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fortunate Youth": [
+     "Joey Muraoka"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "infamous-fan-club": {
+  "name": "Infamous Fan Club",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Jim Martin"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "RESOLVED by Anik 2026-11-18: Jim Martin's old company \u2014 not a band. Anik did UFO videos for it (his 2026-11-16 statement: 'a shitload of work for infamous fan club'). A video-production client, which is why the 2026-11-16 work-match found zero music sources (pairing #134/#142).",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "iration": {
+  "name": "Iration",
+  "art_id": null,
+  "handle": "iration",
+  "members": [
+   "Micah Pueschel",
+   "Adam Taylor",
+   "Joseph Dickens",
+   "Cayson Peterson",
+   "Micah Brown",
+   "Drake Peterson",
+   "Tony Rinaldi",
+   "Kai Rediske",
+   "Catlin Peterson",
+   "Joseph King"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Studio did an acoustic album for Iration (owner-confirmed); sessions May 2016; first offering \"Summer Nights\" (Sep 2016). Album title still unspecified.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-04",
+    "type": "upcoming",
+    "detail": "Waikiki Shell, Honolulu, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-05",
+    "type": "upcoming",
+    "detail": "Maui Arts & Cultural Center, Kahului, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-06",
+    "type": "upcoming",
+    "detail": "KBXtreme, Kailua-Kona, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-09",
+    "type": "upcoming",
+    "detail": "Hard Rock Hotel Riviera Maya, Riviera Maya, Q.R.",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-04",
+    "type": "upcoming",
+    "detail": "Tempe Beach Park, Tempe, AZ",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Stone Ave Revue": [
+     "Micah Brown"
+    ],
+    "Fluid Foundation": [
+     "Micah Brown"
+    ]
+   },
+   "co_billed_with": [
+    "Kash'd Out",
+    "Stick Figure"
+   ],
+   "worked_with": []
+  }
+ },
+ "j-boog": {
+  "name": "J Boog",
+  "art_id": null,
+  "handle": "jboogmusic",
+  "members": [
+   "Jerry Fealofani Afemata"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). 1 upcoming show in tour_dates.json (retrieved 2026-11-16). No members named in sources. ROUND 2 (2026-11-22): Tie item stands CLOSED as documented negative: no 17th Street / Lewis Richards tie located in either pass \u2014 none manufactured.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "Vinoy Park, St. Petersburg, FL, United States",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [
+    "Common Kings",
+    "Stick Figure"
+   ],
+   "worked_with": []
+  }
+ },
+ "jdq": {
+  "name": "JDQ",
+  "art_id": "ART-107",
+  "handle": null,
+  "members": [
+   "Justin Quinn",
+   "Jourdan Gallemore",
+   "Akul Dang",
+   "Erik Osterberg",
+   "Rudi Moore",
+   "Robert J. Mills"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'23rd Century Ska': vocals recorded at 17th Street; mixed at 17th Street by Lewis Richards; Anik Dang executive producer. iTunes Feb 1, 2010. Production wording conflict preserved in pairing log (Gallemore vs Hot Dang Studios). No IG located (2010-era act, appears defunct; gap-fill 2026-11-21).",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Stone Ave Revue": [
+     "Justin Quinn"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "jelly-of-the-month-club": {
+  "name": "Jelly of the Month Club",
+  "art_id": null,
+  "handle": "jellyofthemonthclub",
+  "members": [
+   "Tom Dumont",
+   "Bud Gaugh",
+   "Todd Forman",
+   "Bert Susanka",
+   "Mic De La Torre",
+   "Chris Caplan",
+   "Scott Wittenberg",
+   "James Kee",
+   "Adrian Young"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Whole album (13 tracks) mastered at the studio for the Apr 2018 release. Members on file incl. Bud Gaugh and Mic De La Torre (\"Mic Dangerously\"). FULL PASS 2026-11-21: Debut album track Gone Squatchin features Adrian Young of No Doubt on drums (session, consistent with registry session-participant note)",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Happy Tank": [
+     "Adrian Young",
+     "Todd Forman",
+     "James Kee"
+    ],
+    "Long Beach Dub Allstars": [
+     "Todd Forman",
+     "Bud Gaugh"
+    ],
+    "Sublime with Rome": [
+     "Todd Forman",
+     "Bud Gaugh"
+    ],
+    "Stone Wing": [
+     "Bud Gaugh"
+    ],
+    "Zen Robbi": [
+     "Mic De La Torre",
+     "Scott Wittenberg"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "jet-west": {
+  "name": "Jet West",
+  "art_id": null,
+  "handle": "jetwestmusic",
+  "members": [
+   "Kaleo Wassman",
+   "Matt Liufau",
+   "Chris Warner",
+   "Scott Floquet",
+   "Deren Schneider",
+   "Derek Potter",
+   "Jack Taylor",
+   "Chris Warner / Scott Floquet / Deren Schneider / Derek Potter / Jack Taylor"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Album 'Wake Up' (Jul 29, 2016) made at the studio with Lewis Richards; mastered by Pete Doell at Universal. No band members named in sources. FULL PASS 2026-11-21: Album Wake Up (2016) recorded at 17th Street Recording Studios in Costa Mesa with Lewis Richards FULL PASS 2026-11-21: Lewis Richards recorded steel drum player Chris Arpad on several tracks for Jet West at 17th Street Recording Studio",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Project Out of Bounds": [
+     "Jack Taylor"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "jon-wayne-and-the-pain": {
+  "name": "Jon Wayne and the Pain",
+  "art_id": "ART-110",
+  "handle": "jonwayneandthepain",
+  "members": [
+   "Chris Hicks",
+   "Chuckie Torgerson",
+   "Jon Weight",
+   "Teeto Miller",
+   "Weston Schick",
+   "Chuck Torgerson"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Minnesota band; 'Follow Through' mixed and engineered by Lewis Richards at the studio. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "show",
+    "detail": "The Aquarium, Fargo, ND",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "kash-d-out": {
+  "name": "Kash'd Out",
+  "art_id": null,
+  "handle": "kashdoutmusic",
+  "members": [
+   "Greg Shields",
+   "Jackson Hauserman",
+   "Joey Brohawn",
+   "Marshall Hearne",
+   "Nick Gudzan",
+   "Josh Saldate",
+   "A-Mac"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). 40 upcoming shows in tour_dates.json (retrieved 2026-11-16) \u2014 the most of any act in the file. No members named in sources. FULL PASS 2026-11-21: My Bad (2025) \u2014 Rebel ShakeDown & Kash'd Out \u2014 writers/composers include Lewis Richards and Greg Shields (with Laurence Rugley, Joshua Ullrich, Randy Baker); no further Lewis Richards credits for Kash'd Out located beyond ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "show",
+    "detail": "The Charlotte County Fair, Port Charlotte, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-16",
+    "type": "upcoming",
+    "detail": "Key West Theater, Key West, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-22",
+    "type": "upcoming",
+    "detail": "The Windmill Bar, Cruz Bay, U.S. Virgin Islands",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-23",
+    "type": "upcoming",
+    "detail": "The Windmill Bar, Cruz Bay, U.S. Virgin Islands",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-24",
+    "type": "upcoming",
+    "detail": "The Windmill Bar, Cruz Bay, U.S. Virgin Islands",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-27",
+    "type": "upcoming",
+    "detail": "Putnam Place, Saratoga Springs, NY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "upcoming",
+    "detail": "Soundcheck Studios, Pembroke, MA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-29",
+    "type": "upcoming",
+    "detail": "Starland Ballroom, Sayreville, NJ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "Ocean Mist, Wakefield, RI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-03",
+    "type": "upcoming",
+    "detail": "Town Ballroom, Buffalo, NY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-04",
+    "type": "upcoming",
+    "detail": "Thunderbird Caf\u00e9 & Music Hall, Pittsburgh, PA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-05",
+    "type": "upcoming",
+    "detail": "XL Live, Harrisburg, PA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-06",
+    "type": "upcoming",
+    "detail": "House of Blues Cleveland, Cleveland, OH",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-07",
+    "type": "upcoming",
+    "detail": "Diamondback Music Hall, Belleville, MI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-10",
+    "type": "upcoming",
+    "detail": "Elevation, Grand Rapids, MI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-11",
+    "type": "upcoming",
+    "detail": "Des Plaines Theater, Des Plaines, IL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-12",
+    "type": "upcoming",
+    "detail": "The Pageant, St. Louis, MO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-13",
+    "type": "upcoming",
+    "detail": "Clyde Theatre, Fort Wayne, IN",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-17",
+    "type": "upcoming",
+    "detail": "Cain's Ballroom, Tulsa, OK",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-18",
+    "type": "upcoming",
+    "detail": "The Echo Lounge & Music Hall, Dallas, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-19",
+    "type": "upcoming",
+    "detail": "The Backyard Bar Stage & Grill, Waco, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-20",
+    "type": "upcoming",
+    "detail": "Haute Spot, Cedar Park, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-21",
+    "type": "upcoming",
+    "detail": "House of Blues Houston, Houston, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-12",
+    "type": "upcoming",
+    "detail": "Woodlands Tavern, Columbus, OH",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "HI-FI, Indianapolis, IN",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-14",
+    "type": "upcoming",
+    "detail": "recordBar, Kansas City, MO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-17",
+    "type": "upcoming",
+    "detail": "The Waiting Room Lounge, Omaha, NE",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-18",
+    "type": "upcoming",
+    "detail": "Brues Alehouse Brewing Co., Pueblo, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-19",
+    "type": "upcoming",
+    "detail": "Ophelia's Electric Soapbox, Denver, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-20",
+    "type": "upcoming",
+    "detail": "Soundwell, Salt Lake City, UT",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-21",
+    "type": "upcoming",
+    "detail": "Shrine Social Club, Boise, ID",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-24",
+    "type": "upcoming",
+    "detail": "Nectar Lounge, Seattle, WA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-25",
+    "type": "upcoming",
+    "detail": "Star Theater, Portland, OR",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-26",
+    "type": "upcoming",
+    "detail": "Wow Hall, Eugene, OR",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-27",
+    "type": "upcoming",
+    "detail": "Goldfield Trading Post Roseville, Roseville, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-30",
+    "type": "upcoming",
+    "detail": "venue TBA, Chico, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-31",
+    "type": "upcoming",
+    "detail": "Felton Music Hall, Felton, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-01",
+    "type": "upcoming",
+    "detail": "SLO Brew Rock, San Luis Obispo, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "The Holding Company, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "The Wayfarer, Costa Mesa, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-04",
+    "type": "upcoming",
+    "detail": "Tempe Beach Park, Tempe, AZ",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [
+    "Iration"
+   ],
+   "worked_with": []
+  }
+ },
+ "kenyan-boys-choir": {
+  "name": "Kenyan Boys Choir",
+  "art_id": null,
+  "handle": "boyschoirkenya",
+  "members": [
+   "Henry Wanjala",
+   "Joseph Muyale Inzai",
+   "Mitchell Mwamodo"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Choir with a session at the studio in Mar 2018 (Lewis timeline walk); user confirmed worked-with 2026-11-13. No members named in sources. FULL PASS 2026-11-21: Post-2018 release exists: TWENDE album (released 15 Nov 2023 per Qobuz/Deezer; Wikipedia lists Twende 2024), plus 2024 singles Ni Sawa! and Give Us Hope \u2014 BUT no source ties TWENDE or any post-2018 release to the Mar 2018 17th Street sessio",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "law": {
+  "name": "LAW",
+  "art_id": null,
+  "handle": "lawlbc",
+  "members": [
+   "Aidan Palacios",
+   "Dakota Ethridge",
+   "Jakob Nowell",
+   "Logun Spellacy",
+   "Nick Aguilar",
+   "Jakob James Markus Nowell",
+   "Aidan Robert Palacios",
+   "Nicholas Guy Aguilar",
+   "Logun Cole Spellacy"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Record 'La Bomba' mixed and mastered at the studio by Mic De La Torre in 2018. No members named in sources. DEFUNCT: Jakob Nowell left in 2021 and the band broke up (Wikipedia; gap-fill 2026-11-21).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "lefroy": {
+  "name": "LeFroy",
+  "art_id": null,
+  "handle": "lefroyofficial",
+  "members": [
+   "Scotty Boy",
+   "Barry Lefroy",
+   "Barry Lefroy II",
+   "Paul Susanka",
+   "Kevan Wallace"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Whole album worked on at the studio with Mic De La Torre at the console. Album title unconfirmed (probably \"Rockin The Country\"). No members named in sources. FULL PASS 2026-11-21: COUNTER-EVIDENCE on the EP tie: the band's OWN About page states 'Our music was recorded and engineered at Studio City Sound by Grammy award winning producer Tom Weir' and credits 'Engineering, Mixing and Mastering by T",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Zen Robbi": [
+     "Scotty Boy"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "long-beach-dub-allstars": {
+  "name": "Long Beach Dub Allstars",
+  "art_id": "ART-043",
+  "handle": "longbeachduballstars",
+  "members": [
+   "Opie Ortiz",
+   "Bud Gaugh",
+   "Eric Wilson",
+   "Michael Happoldt",
+   "Tim Wu",
+   "Roger Rivas",
+   "Edwin Kampwirth",
+   "Ian Foreman",
+   "Gil Sharone",
+   "RAS-1",
+   "Jack Maness",
+   "Marshall Goodman",
+   "Todd Forman",
+   "Isaiah Ikey Owens",
+   "Devin Morrison",
+   "Brad Croes"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Recording again at the studio in 2026 with Opie Ortiz in session. Bud and Eric identified as founding members in the 2026-11-12 history pass. FULL PASS 2026-11-21: Echo Mountain High (2023): band 'tracked 13 songs straight to tape before polishing them at 17th Street Recording Studios' \u2014 a published formulation of the 17th Street work on that album (registry already has overdubs/mixing; this sourc",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "upcoming",
+    "detail": "The Holding Company, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "upcoming",
+    "detail": "Deep End Live, Redondo Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "upcoming",
+    "detail": "The Pour House, Paso Robles, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-13",
+    "type": "upcoming",
+    "detail": "Moe's Alley, Santa Cruz, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-07",
+    "type": "upcoming",
+    "detail": "Willie's Hot Chicken, Kailua-Kona, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-08",
+    "type": "upcoming",
+    "detail": "Porter Pavilion, Kilauea, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-09",
+    "type": "upcoming",
+    "detail": "Blue Note Hawaii, Honolulu, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-10",
+    "type": "upcoming",
+    "detail": "da Playground Maui, Wailuku, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Ian Foreman"
+    ],
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Costa Concentrates": [
+     "Opie Ortiz"
+    ],
+    "Jelly of the Month Club": [
+     "Todd Forman",
+     "Bud Gaugh"
+    ],
+    "Happy Tank": [
+     "Todd Forman"
+    ],
+    "Sublime with Rome": [
+     "Todd Forman",
+     "Bud Gaugh",
+     "Eric Wilson"
+    ],
+    "Stone Wing": [
+     "Bud Gaugh",
+     "Eric Wilson"
+    ],
+    "Shortbus": [
+     "Eric Wilson",
+     "RAS-1"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "los-domingueros": {
+  "name": "Los Domingueros",
+  "art_id": null,
+  "handle": "losdominguerosband",
+  "members": [
+   "Luis Miguel",
+   "Gilbert Uribe",
+   "Dino",
+   "John Andino",
+   "Josu\u00e9 Urrutia",
+   "Julian Jimenez",
+   "Grant MacDonald"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Repeated studio work: 'Se acabo' produced with Lewis Richards; album 'Nantli' co-mixed with the studio; 'Gny/Bg' produced by the studio, out 2026-03-06. Deep dive 2026-11-21: RELOCATING, not breaking up \u2014 farewell NM post Oct 20, 2026; Josu\u00e9 Urrutia's wife starts a job in Chula Vista, CA Feb 8, 2027 and he follows; \"Domingueros 2.0 is loading.\" Album lineup: Josu\u00e9, Dino and Luis Miguel + guests. N",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "lovetrafficker": {
+  "name": "Lovetrafficker",
+  "art_id": null,
+  "handle": "lovetrafficker",
+  "members": [
+   "Rian Basilio"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lewis Richards dub-remix credit from the studio's own 2020 post. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "low-budget": {
+  "name": "Low Budget",
+  "art_id": null,
+  "handle": "lowbudgetlive",
+  "members": [
+   "Brandon Hargraves",
+   "Tim Lindsey",
+   "Matt Doheny",
+   "Atom Knott",
+   "Ian Foreman"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "EP 'Perfect Storm' made working with Lewis Richards at the studio, incl. track '7Seas'. Brandon Hargraves's Sep 16, 2023 caption describes a Tom Petty cover done with the studio (@lowbudgetlive).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Ian Foreman"
+    ],
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "my-ruca": {
+  "name": "My Ruca",
+  "art_id": null,
+  "handle": "my_rucaband",
+  "members": [
+   "Gates",
+   "Sauceburn",
+   "Krayola",
+   "Kaizo Hall",
+   "Takazo Hall",
+   "Marcus (surname not located)"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Recorded and mixed at the studio; Lewis mixing Dec 2023; tracks 'Creep' and 'Rumors' matched to the studio work. A bass player is credited on the same tracks, named in sources only by a handle.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "natural-vibrations": {
+  "name": "Natural Vibrations",
+  "art_id": "ART-160",
+  "handle": "naturalvibrationsmusic",
+  "members": [
+   "Penidean Pua'auli",
+   "Wayne Enos",
+   "Jehua Evans",
+   "Mana Thome",
+   "Shane Abraham",
+   "Sam Ites",
+   "Lucas Hom",
+   "Wayne Tejada",
+   "Pu'unui",
+   "Jonah Moananu",
+   "Kayton Macariola",
+   "Keoni Macariola",
+   "Ricky Ibarra",
+   "Tony Saenz",
+   "Ekona Ravey",
+   "Jamin Wong",
+   "Brett Cummings",
+   "Max O'Leary",
+   "Timothy Pacheco",
+   "Stacy Medeiros"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Known as Natty Vibes. User owner-confirms \"we did a bunch of stuff with natty vibes\" \u2014 worked-with, specifics open. FULL PASS 2026-11-21: Detail added to the known 'Make You Stay' tie: The Pier states the track 'was recorded with Lewis Richards at 17th Street Recording Studios in Costa Mesa, CA and features Travis Walpole of Fortunate Youth on percussions' \u2014 a session-player credit not previously ",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fluid Foundation": [
+     "Tony Saenz"
+    ],
+    "Through The Roots": [
+     "Ekona Ravey"
+    ],
+    "Mike Pinto": [
+     "Max O'Leary"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "new-reb": {
+  "name": "New Reb",
+  "art_id": "ART-123",
+  "handle": "newrebofficial",
+  "members": [
+   "Dan Kelly",
+   "Drew Misik",
+   "Chris Berry"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Minnesota act; 2023 Lewis Richards-produced album cycle: 'Reset', 'New Love', 'Darklight', 'Thrive', 'Fly Away'. No band members named in sources. FULL PASS 2026-11-21: Independent press corroboration for Optimystic Future: Daily Reggae states 'New Reb teamed with Lew Richards, who has produced Fortunate Youth' for the album, and in a second piece that a New Reb track's 'riddim was produced by Lew",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "nice-swell": {
+  "name": "Nice & Swell",
+  "art_id": "ART-063",
+  "handle": "niceandswell",
+  "members": [
+   "Grant Esco",
+   "Arturo Grimes",
+   "John Wedner",
+   "Brendyn Quiroz",
+   "Grant Samuel Escalante",
+   "Brendyn Zion Quiroz"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Back in the studio fall 2026. Deep dive 2026-11-21: the Capital Dub collab title is \"Sweet Sounds (Northside)\" (Aug 2024, recorded at the studio \u2014 Lewis post). First Room 2 Grow single was \"Is There Any Love?\" feat. @74odd (Feb 14, 2025). A Nov 13, 2026 release \"Cocos\" was announced Oct 23 \u2014 attribution needs the full caption before grading (flagged, not merged). Free show at Fred's, Huntington Be",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "ojo-de-buey": {
+  "name": "Ojo de Buey",
+  "art_id": null,
+  "handle": "ojodebuey",
+  "members": [
+   "Cayetano",
+   "Cherry Brown",
+   "Shurry Rub\u00ed",
+   "Bryan Sojo",
+   "Ronny Flores",
+   "Oscar Kopper",
+   "Wilberth Z\u00fa\u00f1iga",
+   "Carlos R. Ag\u00fcero Q. (\"Cayeto\")",
+   "Bruno Carboni",
+   "Ale Chac\u00f3n (Alejandro Chac\u00f3n)",
+   "Dago Rodr\u00edguez",
+   "Luiska (\"LuisK\")",
+   "Victor Rojas",
+   "Andr\u00e9s Cervilla",
+   "Esteban Gonz\u00e1lez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Full recording sessions at the studio Jul 2019; Lewis Richards dub-remix credit in the studio's own 2020 post. FULL PASS 2026-11-21: NEW DOCUMENTED TIE not in the registry: 'Uppercut' \u2014 Blackdali (Dar\u00edo Alturria, ex-Kameleba) single featuring Ojo de Buey \u2014 'fue grabada en el reconocido estudio de California 17th Street Recording Studios\u2026 y fue producida y mezclada por Lewis Richards' (recorded at ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Thicker Than Thieves": [
+     "Victor Rojas"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "one-draw": {
+  "name": "One Draw",
+  "art_id": null,
+  "handle": "onedrawmusic",
+  "members": [
+   "Anthony Agular",
+   "Lewis Richards",
+   "Rich Torralba",
+   "Sean Alan Alexander",
+   "Tim Frankeny",
+   "Jamal",
+   "Damion",
+   "Matt Roberts"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lewis Richards dub-remix credit from the studio's own 2020 post. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "South Swell Syndicate": [
+     "Lewis Richards"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards"
+    ],
+    "Philieano": [
+     "Lewis Richards"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ],
+    "The Originalites": [
+     "Tim Frankeny"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "pacific-dub": {
+  "name": "Pacific Dub",
+  "art_id": "ART-127",
+  "handle": "pacificdub",
+  "members": [
+   "Colton Place",
+   "Ryan Naglich",
+   "Ryan",
+   "Chris Hurley",
+   "Bryce",
+   "Juddy",
+   "Colton",
+   "Bryce Klemer",
+   "David Delaney",
+   "Justin Quaress",
+   "Casey Eubanks",
+   "Nathan Ueda",
+   "Hunter Porter",
+   "Sean Rawlings",
+   "Adam Carrillo"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Cut singles at the studio in 2014. Tour file notes the act explicitly had no upcoming shows as of 2026-11-16. TITLE CAUTION (Anik, 2026-11-21): 'Wasted' rests on Lewis's own post caption, and Anik states Lewis sometimes doesn't know the titles and puts whatever he wants in posts \u2014 so 'Wasted' may be Lewis's informal label, not the song's real title. The item stays open; Anik doesn't know whether i",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "papafish": {
+  "name": "Papafish",
+  "art_id": null,
+  "handle": "papafishmusic",
+  "members": [
+   "Nancy Pride",
+   "Greg Menjivar",
+   "Nick Papageorge",
+   "Dante Chocano",
+   "Sam Sobo",
+   "Brian Tran",
+   "Jason Fragoso",
+   "Tony Sangiacomo",
+   "Nancy Rae Pride"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Northridge band; live acoustic cover of 'Never There' recorded at the studio Dec 2012. Dormancy: band appears dormant/defunct \u2014 sources end ~2013 (gap-fill 2026-11-21). FULL PASS 2026-11-21: DISCOGRAPHY CORRECTION to the registry's 'NO commercial release located anywhere': Papafish DID release a commercial album after the registry's ~2013 source cutoff \u2014 'Party Attire' (May 1, 2018, MondoTunes, 10",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fluid Foundation": [
+     "Nick Papageorge"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "pawn-shop-kings": {
+  "name": "Pawn Shop Kings",
+  "art_id": null,
+  "handle": "pawnshopkings",
+  "members": [
+   "Joel Owen",
+   "Scott Owen"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Session-likely batch act confirmed by the user 2026-11-13 as actual studio work. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Side Deal": [
+     "Joel Owen",
+     "Scott Owen"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "pepper": {
+  "name": "Pepper",
+  "art_id": null,
+  "handle": "pepperlive",
+  "members": [
+   "Kaleo Wassman",
+   "Bret Bollinger",
+   "Yesod Williams"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). Kaleo Wassman of Pepper had a recording day at the studio in 2018. 28 upcoming shows in tour_dates.json (retrieved 2026-11-16).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-01-15",
+    "type": "upcoming",
+    "detail": "The UC Theatre, Berkeley, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-16",
+    "type": "upcoming",
+    "detail": "House of Blues Anaheim, Anaheim, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-17",
+    "type": "upcoming",
+    "detail": "The Sound, Del Mar, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-16",
+    "type": "upcoming",
+    "detail": "Club LA, Destin, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-17",
+    "type": "upcoming",
+    "detail": "The Plaza Live, Orlando, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-19",
+    "type": "upcoming",
+    "detail": "The Ranch Concert Hall & Saloon, Fort Myers, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-20",
+    "type": "upcoming",
+    "detail": "Ponte Vedra Concert Hall, Ponte Vedra Beach, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-21",
+    "type": "upcoming",
+    "detail": "Neighborhood Theatre, Charlotte, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-23",
+    "type": "upcoming",
+    "detail": "Bowstring Brewyard, Wilmington, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-24",
+    "type": "upcoming",
+    "detail": "The NorVa, Norfolk, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-26",
+    "type": "upcoming",
+    "detail": "The National, Richmond, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-27",
+    "type": "upcoming",
+    "detail": "Harrah's Resort - The Pool Dayclub, Atlantic City, NJ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-28",
+    "type": "upcoming",
+    "detail": "Irving Plaza, New York, NY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-02",
+    "type": "upcoming",
+    "detail": "Paradise Rock Club, Boston, MA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-03",
+    "type": "upcoming",
+    "detail": "Aura, Portland, ME",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-05",
+    "type": "upcoming",
+    "detail": "Thunderbird Music Hall, Pittsburgh, PA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-06",
+    "type": "upcoming",
+    "detail": "The Pike Room @ The Crofoot, Pontiac, MI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-07",
+    "type": "upcoming",
+    "detail": "Roxy Mahall's, Cleveland, OH",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-09",
+    "type": "upcoming",
+    "detail": "Madrid Theatre, Kansas City, MO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-10",
+    "type": "upcoming",
+    "detail": "Delmar Hall, Saint Louis, MO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-12",
+    "type": "upcoming",
+    "detail": "Warehouse Live Midtown, Houston, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "Central Machine Works Brewery, Austin, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-14",
+    "type": "upcoming",
+    "detail": "The Echo Lounge & Music Hall, Dallas, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-16",
+    "type": "upcoming",
+    "detail": "Sunshine Theater, Albuquerque, NM",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-18",
+    "type": "upcoming",
+    "detail": "Felton Music Hall, Felton, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-19",
+    "type": "upcoming",
+    "detail": "Golden State Theatre, Monterey, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-20",
+    "type": "upcoming",
+    "detail": "Ace of Spades, Sacramento, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "Tempe Beach Park, Tempe, AZ",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [
+    "Common Kings",
+    "Rebelution"
+   ],
+   "worked_with": []
+  }
+ },
+ "project-out-of-bounds": {
+  "name": "Project Out of Bounds",
+  "art_id": null,
+  "handle": "projectoutofbounds",
+  "members": [
+   "Jonathan Orara",
+   "Kris Asgharzadeh",
+   "Austin Lorber",
+   "Ryan Rutherford",
+   "Matt Boardman",
+   "Jack Taylor",
+   "Jeff Hodson",
+   "Andy Chase",
+   "Nate Jones",
+   "Evan Jones"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Recording at the studio in Nov 2026; Jonathan Orara tracking operatic vocals on a new track (Nov 8, 2026, 20-frame session carousel).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Jet West": [
+     "Jack Taylor"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "rebel-shakedown": {
+  "name": "Rebel Shakedown",
+  "art_id": "ART-202",
+  "handle": "rebelshakedown",
+  "members": [
+   "Casey Sullivan",
+   "John Landry",
+   "Josh Ullrich",
+   "Laurence Rugley",
+   "Matt Liufau",
+   "Nick Sabia",
+   "Travis Walpole",
+   "Joshua Zachariah Ullrich",
+   "Randal Baker",
+   "Dan Kujat",
+   "Kai Kerner",
+   "Filiberto Quintero",
+   "Salvador Martinez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "2015 EP 'World on Fire' produced with Lewis Richards and released ON the 17th Street Records label; streamed full-band from the studio in 2020. No band members named in sources; Casey Sullivan, Matt Liufau and Travis Walpole are featured contributors on the EP (see their person records). FULL PASS 2026-11-21: NEW writing-grade tie not in the registry's tie list: 'Good Times' (single, Jul 16, 2025)",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fortunate Youth": [
+     "Travis Walpole"
+    ],
+    "Seedless": [
+     "Travis Walpole",
+     "Casey Sullivan",
+     "Matt Liufau"
+    ],
+    "Roots of Mine": [
+     "Nick Sabia",
+     "John Landry",
+     "Dan Kujat"
+    ],
+    "South Swell Syndicate": [
+     "Nick Sabia"
+    ],
+    "Headshine": [
+     "Nick Sabia"
+    ],
+    "The Goodies": [
+     "Nick Sabia"
+    ],
+    "White Glove Service": [
+     "Casey Sullivan"
+    ],
+    "Burritos": [
+     "Casey Sullivan"
+    ],
+    "Phat Reggae Dub Status": [
+     "Josh Ullrich"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "rebelution": {
+  "name": "Rebelution",
+  "art_id": null,
+  "handle": "rebelutionmusic",
+  "members": [
+   "Eric Rachmany",
+   "Rory Carey",
+   "Marley D. Williams",
+   "Wesley Finley",
+   "Matt Velasquez",
+   "Eric Hirschhorn",
+   "Kyle Ahern",
+   "Zach Meyerowitz",
+   "Khris Royal",
+   "Mike Eyia"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). Eric Rachmany of Rebelution recorded a couple of songs at the studio as his own solo work (owner-stated) \u2014 not a Rebelution band claim. The act's Apr 24, 2027 San Jose listing is stale and was excluded from shows. Owner ruling 2026-11-21: \"rebelution never did a record with us, eric recorded with us as a guest vocal.\"",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-03-11",
+    "type": "upcoming",
+    "detail": "Vinoy Park, St. Petersburg, FL, United States",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "Tempe Beach Park, Tempe, AZ, United States",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona (festival), AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-04",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-17",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Texas (festival), Dallas, TX",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-18",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Texas (festival), Austin, TX",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Goodies": [
+     "Eric Hirschhorn"
+    ],
+    "Sono Vero": [
+     "Eric Hirschhorn"
+    ],
+    "South Swell Syndicate": [
+     "Eric Hirschhorn"
+    ]
+   },
+   "co_billed_with": [
+    "Common Kings",
+    "Pepper",
+    "Slightly Stoopid"
+   ],
+   "worked_with": []
+  }
+ },
+ "roots-of-mine": {
+  "name": "Roots of Mine",
+  "art_id": "ART-051",
+  "handle": "rootsofmine",
+  "members": [
+   "John Landry",
+   "Dan Kujat",
+   "Aaron Austin",
+   "Josh Cardinali",
+   "Cameron",
+   "Mike Giles",
+   "Eamonn Conwell",
+   "Stephen Lasbreak",
+   "Nick Sabia",
+   "Adrian Olmos"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Clients, owner-confirmed. Albums 'Another Way' (2017) and the self-titled 16-track album (Sep 12, 2022), both produced by Lewis Richards at the studio. ART-051 per MEMORY.md (group page states no ART id).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Thank You so much to Everyone at 17th Street Recording Studios for helping us share a fun night of music.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "dm_reply",
+    "detail": "Dan Kujat approved his bio draft by DM and identified \"Out on the Ocean\" firsthand.",
+    "source": "IG DM (dm-replies-archive-2026-11-28.md)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Nick Sabia"
+    ],
+    "Rebel Shakedown": [
+     "Nick Sabia",
+     "John Landry",
+     "Dan Kujat"
+    ],
+    "Headshine": [
+     "Nick Sabia"
+    ],
+    "The Goodies": [
+     "Nick Sabia"
+    ],
+    "Stoney Eye Studios": [
+     "Josh Cardinali"
+    ],
+    "The Outriders": [
+     "Adrian Olmos"
+    ],
+    "Burritos": [
+     "Adrian Olmos"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "rumble-king": {
+  "name": "Rumble King",
+  "art_id": null,
+  "handle": "rumbleking",
+  "members": [
+   "Aaron Deily",
+   "Corey Miller",
+   "Damian Alavarez",
+   "Johnny Main",
+   "Scott Ramirez",
+   "Ulysses Gallegos",
+   "Shannon Scott Ramirez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'Guilty Man' and 'Chasin' the Blues' recorded at the studio and produced by Lewis Richards in 2026. Full lineup on file (Aaron Deily frontman). FULL PASS 2026-11-21: Independent release-metadata corroboration of the on-file tie: Qobuz credits 'Guilty Man (feat. Dan Kelly & Ry Bradley)' with 'Lewis Richards, Co-Producer' (alongside Aaron Deily lyricist/composer), and the official video states it wa",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "show",
+    "detail": "WXYZ Bar at Aloft Ontario-Rancho Cucamonga, Rancho Cucamonga, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Huge thanks to Lewis Richards at 17th Street Recording Studio for helping us bring this song to life and making this recording what it is.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Followed by @17thstreet",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "seedless": {
+  "name": "Seedless",
+  "art_id": null,
+  "handle": "seedlessband",
+  "members": [
+   "Matt Liufau",
+   "Casey Sullivan",
+   "Joe Bakhos",
+   "Juan Rios",
+   "Travis Walpole",
+   "Kat Nestel",
+   "Shay Pino",
+   "Anthony Wells",
+   "Grant Rivera"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'The Orange Album' produced by Lewis Richards and 17th St. Recordings (preorder Sep 2016). Susie Liufau (Essel) is NOT a member \u2014 she is Matt's sister (user, 2026-11-12). Spotify link is track-level from track_links_master. FULL PASS 2026-11-21: Corroboration with track-level specifics for the on-file ties: Twisted Roots (2010) \u2014 The Pier review states 'Album Produced by: Lewis Richards @ 17th Str",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Rebel Shakedown": [
+     "Travis Walpole",
+     "Casey Sullivan",
+     "Matt Liufau"
+    ],
+    "Fortunate Youth": [
+     "Travis Walpole"
+    ],
+    "White Glove Service": [
+     "Casey Sullivan"
+    ],
+    "Burritos": [
+     "Casey Sullivan",
+     "Shay Pino"
+    ],
+    "Stone Ave Revue": [
+     "Juan Rios"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": [
+    "Sam Scarce"
+   ]
+  }
+ },
+ "shortbus": {
+  "name": "Shortbus",
+  "art_id": "ART-137",
+  "handle": null,
+  "members": [
+   "Eric Wilson",
+   "RAS-1",
+   "Trey Pangborn",
+   "Damian Ramirez",
+   "Kelly Vargas",
+   "Richard Arthur Smith"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In the studio's historical client list (ART-137); user confirmed Bud & Eric's post-Sublime bands recorded at the studio. DEFUNCT: split October 2007 (Wikipedia/Discogs; gap-fill 2026-11-21). No band IG exists. Drummer: print sources (Wikipedia/Discogs) name DAMION Ramirez \u2014 see Lewis-list item 12 note. Item 12 RESOLVED by Lewis 2026-11-21: the drummer is Damian Ramirez.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Long Beach Dub Allstars": [
+     "Eric Wilson",
+     "RAS-1"
+    ],
+    "Sublime with Rome": [
+     "Eric Wilson"
+    ],
+    "Stone Wing": [
+     "Eric Wilson"
+    ],
+    "Slightly Stoopid": [
+     "Kelly Vargas"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "simpkin-project": {
+  "name": "Simpkin Project",
+  "art_id": null,
+  "handle": "simpkinproject",
+  "members": [
+   "Phil Simpkin",
+   "Shawn Taylor",
+   "Sean Kennedy",
+   "Ralph Arenas",
+   "Sergio Sandoval",
+   "Andrew Rodriguez",
+   "Jules Luna",
+   "Eric Riegler",
+   "Nick Zermino",
+   "Pasquale DeRosa",
+   "Mark Thompson",
+   "Kevin Bayless",
+   "Chris Peeslee",
+   "Bryan Griffiths"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Confirmed worked-with 2026-11-13. Correction on file: 'Gold to Me' is a Dirty Heads track co-written by Phil Simpkin; 'Phantoms of Summer' is that album's subtitle, not a track.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "sinizen": {
+  "name": "Sinizen",
+  "art_id": "ART-138",
+  "handle": null,
+  "members": [
+   "Kevin Brown",
+   "Jorge Guzman",
+   "Mike Manning",
+   "Gary Larason",
+   "Ryan Harvey"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "User named Sinizen as worked-with 2026-11-13. JDQ is featured on their 'Grass Roots Culture' ('Take It Easy'). FULL PASS 2026-11-21: Discography correction to the on-file 'no discography source / no streaming presence located' note: Sinizen DOES have a documented discography and live streaming presence \u2014 The Pier: 'Currently, Sinizen has 2 albums out with their 2010 Release of Grass Roots Culture ",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "slaves-to-humanity": {
+  "name": "Slaves to Humanity",
+  "art_id": null,
+  "handle": "slavestohumanity",
+  "members": [
+   "Charles Colin",
+   "Aidan Amini",
+   "Pierce Akers",
+   "Shane Ryan",
+   "Nathan Johnson",
+   "Max Hickman"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'I'm Alive' had a pre-recording session at the studio and was co-written with Charlie Colin.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Side Deal": [
+     "Charles Colin"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "slightly-stoopid": {
+  "name": "Slightly Stoopid",
+  "art_id": "ART-045",
+  "handle": "slightlystoopid",
+  "members": [
+   "Kyle McDonald",
+   "Miles Doughty",
+   "Ryan Moran",
+   "Daniel Delacruz",
+   "Paul Wolstencroft",
+   "Andy Geib",
+   "Adam Bausch",
+   "Christofer Welter",
+   "Oguer Ocon",
+   "Kelly Vargas",
+   "Dan Lancelot",
+   "Damion Ramirez",
+   "Paul Vrieling",
+   "Eric Bausch"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Owner-believed recorded at the studio in its Jesus Wore Dickies era; the band's own Mar 15, 2021 post captions 'Everything You Need sessions in the Jesus Wore Dickies studio'. Lewis calls 'Everything You Need' (2003) '17th Street's first record' \u2014 his statement, not an album credit.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-08",
+    "type": "upcoming",
+    "detail": "Aragon Ballroom, Chicago, IL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-11",
+    "type": "upcoming",
+    "detail": "Desert Diamond Arena, Glendale, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-09",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-10",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-11",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-12",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-16",
+    "type": "upcoming",
+    "detail": "Kia Forum, Inglewood, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-11",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-12",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-14",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-04",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona Festival, Tempe, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-09",
+    "type": "upcoming",
+    "detail": "Grand Targhee Resort (Targhee Fest, Jul 9-11), Alta, WY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-10",
+    "type": "upcoming",
+    "detail": "Targhee Fest \u2014 Grand Targhee Resort, Alta, WY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-11",
+    "type": "upcoming",
+    "detail": "Targhee Fest \u2014 Grand Targhee Resort, Alta, WY",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fluid Foundation": [
+     "Kyle McDonald"
+    ],
+    "Shortbus": [
+     "Kelly Vargas"
+    ]
+   },
+   "co_billed_with": [
+    "Common Kings",
+    "Dirty Heads",
+    "Rebelution",
+    "Stick Figure"
+   ],
+   "worked_with": []
+  }
+ },
+ "sono-vero": {
+  "name": "Sono Vero",
+  "art_id": "ART-161",
+  "handle": "sonovero",
+  "members": [
+   "DG the Beach Boy",
+   "Moi Ses",
+   "Aaron Argueta",
+   "Charlie Ueda",
+   "Ollie Kaminskas",
+   "Dan Rodriguez",
+   "Eric Hirschhorn",
+   "Dhillon Taylor",
+   "Anthony Kochis",
+   "Moises Enrique Juarez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Wrote and recorded with Lewis Richards at the studio 2012\u20132013; EP 'Roses for the Reckless' finished Dec 2013. No current Instagram link after a 2026-11-12 check. FULL PASS 2026-11-21: Two single-level Lewis Richards ties documented by The Pier, beyond the on-file Roses for the Reckless EP tie: (1) 'Give You The World' (Jun 3, 2013) \u2014 'Charlie [Ueda] helped produce the song alongside Lewis Richard",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Goodies": [
+     "Eric Hirschhorn"
+    ],
+    "South Swell Syndicate": [
+     "Eric Hirschhorn"
+    ],
+    "Rebelution": [
+     "Eric Hirschhorn"
+    ],
+    "The Outriders": [
+     "Anthony Kochis"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "soultry-dubs": {
+  "name": "Soultry Dubs",
+  "art_id": null,
+  "handle": "soultrydubs",
+  "members": [
+   "Cynthya"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lewis Richards dub-remix credit from the studio's own 2020 post. No members named in sources. Renamed 2026-11-18: web sources uniformly spell the act \"Soultry Dubs\" (solo artist Cynthya, Long Beach); the old spelling came from a locally transcribed studio post. FULL PASS 2026-11-21: Soultry Sound (2018/2019) production LOCATED \u2014 it is a Stoney Eye Studios / Josh Cardinali production, NOT 17th Stre",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "south-swell-syndicate": {
+  "name": "South Swell Syndicate",
+  "art_id": null,
+  "handle": "southswellsyndicate",
+  "members": [
+   "Nick Sabia",
+   "Mick Attardo",
+   "Lewis Richards",
+   "Nicholas Sabia",
+   "Ian Foreman",
+   "Jamey 'Zeb' Dekofsky",
+   "Ronnie King",
+   "Christopher Tinoco",
+   "Tim Cummins",
+   "Eric Hirschhorn",
+   "Warren Huang",
+   "Cade Gotthardt",
+   "Nick Crane",
+   "Harry Ostrander",
+   "Mr. Chinn"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Newly verified current act with repeated 2025 studio work: 'Earth Keeps Spinning', 'Colitas', 'All Over Again'. No members named in sources. BASS QUESTION RESOLVED (deep dive 2026-11-21, Qobuz per-track credits): Lewis Richards plays bass on most tracks; Tim Cummins plays bass on at least one \u2014 BOTH, per-track split, Lewis primary. This closes Lewis-list item #11. Full album: Go Where I Please, Ju",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman",
+     "Lewis Richards"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Roots of Mine": [
+     "Nick Sabia"
+    ],
+    "Rebel Shakedown": [
+     "Nick Sabia"
+    ],
+    "Headshine": [
+     "Nick Sabia"
+    ],
+    "The Goodies": [
+     "Nick Sabia",
+     "Eric Hirschhorn",
+     "Cade Gotthardt"
+    ],
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards",
+     "Ronnie King"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards",
+     "Ronnie King"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ],
+    "Sono Vero": [
+     "Eric Hirschhorn"
+    ],
+    "Rebelution": [
+     "Eric Hirschhorn"
+    ],
+    "GHOST.WAV": [
+     "Jamey 'Zeb' Dekofsky"
+    ],
+    "Lifeline HB": [
+     "Ronnie King"
+    ],
+    "Core 10": [
+     "Ronnie King"
+    ],
+    "Ryan Heflin": [
+     "Christopher Tinoco"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "stick-figure": {
+  "name": "Stick Figure",
+  "art_id": null,
+  "handle": "stickfiguremusic",
+  "members": [
+   "Johnny Cosmic",
+   "KBong",
+   "Kevin Offitzer",
+   "Scott Woodruff",
+   "Tommy Suliman",
+   "Will Phillips"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In-studio remix work at 17th Street, Mar 2014 (Lewis captions). 21 upcoming shows in tour_dates.json. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-01-09",
+    "type": "upcoming",
+    "detail": "Hard Rock Hotel Riviera Maya, Riviera Maya (Maya Riviera), Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-10",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-11",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-12",
+    "type": "upcoming",
+    "detail": "Closer to the Sun \u2014 Hard Rock Hotel Riviera Maya, Solidaridad, Mexico",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-11",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-12",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-13",
+    "type": "upcoming",
+    "detail": "Vinoy Park, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-14",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Florida, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-03",
+    "type": "upcoming",
+    "detail": "Talking Stick Resort Amphitheatre, Phoenix, AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-05",
+    "type": "upcoming",
+    "detail": "Fiddler's Green Amphitheatre, Greenwood Village, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-05",
+    "type": "upcoming",
+    "detail": "Fiddler's Green Amphitheatre (@fiddlersgreenco), Denver, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-07",
+    "type": "upcoming",
+    "detail": "Red Rocks Amphitheatre, Morrison, CO",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-09",
+    "type": "upcoming",
+    "detail": "Mystic Lake Amphitheater, Shakopee, MN",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-11",
+    "type": "upcoming",
+    "detail": "Acrisure Amphitheater, Grand Rapids, MI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-13",
+    "type": "upcoming",
+    "detail": "Bethel Woods Center for the Arts, Bethel, NY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-18",
+    "type": "upcoming",
+    "detail": "Xfinity Center, Mansfield, MA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-20",
+    "type": "upcoming",
+    "detail": "Northwell at Jones Beach Theater, Wantagh, NY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-22",
+    "type": "upcoming",
+    "detail": "BankNH Pavilion, Gilford, NH",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-24",
+    "type": "upcoming",
+    "detail": "Jiffy Lube Live, Bristow, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-26",
+    "type": "upcoming",
+    "detail": "Veterans United Home Loans Amphitheater, Virginia Beach, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-06-29",
+    "type": "upcoming",
+    "detail": "Truliant Amphitheater, Charlotte, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-01",
+    "type": "upcoming",
+    "detail": "iTHINK Financial Amphitheatre, West Palm Beach, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-03",
+    "type": "upcoming",
+    "detail": "MIDFLORIDA Credit Union Amphitheatre, Tampa, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-08",
+    "type": "upcoming",
+    "detail": "Utah First Credit Union Amphitheatre, West Valley City, UT",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-08",
+    "type": "upcoming",
+    "detail": "Utah First Credit Union Amphitheatre (@utahfirstamp), Salt Lake City, UT",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-10",
+    "type": "upcoming",
+    "detail": "North Island Credit Union Amphitheatre, Chula Vista, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-10",
+    "type": "upcoming",
+    "detail": "North Island Credit Union Amphitheatre (@northislandamp), San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-13",
+    "type": "upcoming",
+    "detail": "F&M Bank Amphitheater, Long Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-15",
+    "type": "upcoming",
+    "detail": "Toyota Amphitheatre, Wheatland, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-15",
+    "type": "upcoming",
+    "detail": "Toyota Amphitheatre (@toyotaamp), Sacramento, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-07-17",
+    "type": "upcoming",
+    "detail": "The Gorge Amphitheatre, George, WA",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fluid Foundation": [
+     "Kevin Offitzer"
+    ],
+    "KBong": [
+     "Johnny Cosmic",
+     "KBong"
+    ]
+   },
+   "co_billed_with": [
+    "Common Kings",
+    "Iration",
+    "J Boog",
+    "Slightly Stoopid"
+   ],
+   "worked_with": []
+  }
+ },
+ "stone-ave-revue": {
+  "name": "Stone Ave Revue",
+  "art_id": "ART-142",
+  "handle": null,
+  "members": [
+   "Geoff Howell",
+   "Lewis Richards",
+   "Micah Brown",
+   "Justin Quinn",
+   "Juan Rios",
+   "Dave Paul Dutt",
+   "R.J. Mills",
+   "Ronnie King",
+   "Delly McGregor",
+   "Kat Nestel"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lineup in the Page's own words (Jul 16, 2010): 'Stone Ave Revue is Geoff Howell, Lewis Richards, Micah Brown, Justin Quinn.' Album 'Lose Control' (11 tracks, Oct 1, 2010, Bandcamp); Anik Dang executive producer. Name form corrected by Anik: 'stone ave revue is the name.' FULL PASS 2026-11-21: Lose Control (Oct 1, 2010, 11 tracks): 'Album Produced by Lewis Richards @ 17th Street Studios' (verbatim)",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Iration": [
+     "Micah Brown"
+    ],
+    "Fluid Foundation": [
+     "Micah Brown"
+    ],
+    "JDQ": [
+     "Justin Quinn"
+    ],
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "South Swell Syndicate": [
+     "Lewis Richards",
+     "Ronnie King"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards",
+     "Ronnie King"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Philieano": [
+     "Lewis Richards"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ],
+    "Seedless": [
+     "Juan Rios"
+    ],
+    "Lifeline HB": [
+     "Ronnie King"
+    ],
+    "Core 10": [
+     "Ronnie King"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "stone-wing": {
+  "name": "Stone Wing",
+  "art_id": "ART-143",
+  "handle": null,
+  "members": [
+   "Bud Gaugh",
+   "Eric Wilson",
+   "Jason Robins",
+   "Zach Partain",
+   "Phillip Savell",
+   "Lewis Richards"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Bud & Eric's post-Sublime band (catalog form 'Stonewing'), recorded at the studio roughly 2004\u20132009 per Lewis's caption. Lewis was also on tour with Stonewing in Aug 2009. Gap-fill 2026-11-21: NO verified IG handle \u2014 @stonewing is an unrelated individual (Matt Erion) and @stonewingband could not be verified; do not attach either.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Long Beach Dub Allstars": [
+     "Bud Gaugh",
+     "Eric Wilson"
+    ],
+    "Jelly of the Month Club": [
+     "Bud Gaugh"
+    ],
+    "Sublime with Rome": [
+     "Bud Gaugh",
+     "Eric Wilson"
+    ],
+    "Shortbus": [
+     "Eric Wilson"
+    ],
+    "South Swell Syndicate": [
+     "Lewis Richards"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards"
+    ],
+    "Philieano": [
+     "Lewis Richards"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "sublime-with-rome": {
+  "name": "Sublime with Rome",
+  "art_id": "ART-005",
+  "handle": "sublimewithrome",
+  "members": [
+   "Rome Ramirez",
+   "Eric Wilson",
+   "Bud Gaugh",
+   "Josh Freese",
+   "Carlos Verdugo",
+   "Jason Vick",
+   "Joe Tomino",
+   "Brian Allen",
+   "Todd Forman",
+   "Gabrial McNair",
+   "Tony Kanal",
+   "Stu Brooks"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Recorded at the studio (owner-confirmed) \u2014 internal billing: eight days of recording time, Feb 2011; studio Page Feb 23, 2011 \"Closed sessions with Sublime with Rome this week.\" Distinct from Sublime, which never recorded there. Touring concluded; final U.S. show Dec 14, 2024. FULL PASS 2026-11-21: STATUS CORRECTION: the act is DEFUNCT \u2014 years active 2009\u20132024; Ramirez departed end of 2024 after a",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Long Beach Dub Allstars": [
+     "Todd Forman",
+     "Bud Gaugh",
+     "Eric Wilson"
+    ],
+    "Jelly of the Month Club": [
+     "Todd Forman",
+     "Bud Gaugh"
+    ],
+    "Happy Tank": [
+     "Todd Forman"
+    ],
+    "Stone Wing": [
+     "Bud Gaugh",
+     "Eric Wilson"
+    ],
+    "Shortbus": [
+     "Eric Wilson"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-goodies": {
+  "name": "The Goodies",
+  "art_id": null,
+  "handle": "thegoodiesmusic_",
+  "members": [
+   "Justin Goodman",
+   "Zan",
+   "Justin 'Goodie' Goodman",
+   "Nick Sabia",
+   "Eric Hirschhorn",
+   "Cade Gotthardt",
+   "Zan Smith"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Verified studio work-matches incl. 'All The Love We Bring', 'Keep On Movin'' and a 'What's Up' cover. Members: Justin Goodman and Zan. FULL PASS 2026-11-21: Corroboration: EP 'Recorded at Orange County's 17th Street Recording Studio\u2026 Music Production: 17th Street Recording Studios, Costa Mesa CA'; 'Runnin\u2026 Recorded at 17th Street Recording Studio\u2026 with Lewis Richards', produced by Lewis Richards. ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "recorded at 17th Street Studios with the incredible Lou Richards",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Roots of Mine": [
+     "Nick Sabia"
+    ],
+    "South Swell Syndicate": [
+     "Nick Sabia",
+     "Eric Hirschhorn",
+     "Cade Gotthardt"
+    ],
+    "Rebel Shakedown": [
+     "Nick Sabia"
+    ],
+    "Headshine": [
+     "Nick Sabia"
+    ],
+    "Sono Vero": [
+     "Eric Hirschhorn"
+    ],
+    "Rebelution": [
+     "Eric Hirschhorn"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-green": {
+  "name": "The Green",
+  "art_id": null,
+  "handle": "thegreen808",
+  "members": [
+   "Brad \"BW\" Watanabe",
+   "Caleb Keolanui",
+   "Ikaika Antone",
+   "Jordan Espinoza",
+   "Zion Thompson",
+   "JP Kennedy",
+   "Leslie Ludiazo"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). 2 upcoming shows in tour_dates.json (retrieved 2026-11-16). No members named in sources. FULL PASS 2026-11-21: NO_TIE re-confirmed with the mechanism: their Costa Mesa recording was HURLEY Studios (Hawai'i '13 sessions, early 2013, prod. Danny Kalb). New album Titles (2026, Ineffable) recorded at Ka Ma'o Studios, Honolulu.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "The Venue at Thunder Valley Casino Resort, Lincoln, CA, United States",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-27",
+    "type": "upcoming",
+    "detail": "LEOPALACE RESORT GUAM, Yona, Guam",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-originalites": {
+  "name": "The Originalites",
+  "art_id": "ART-036",
+  "handle": "theoriginalites",
+  "members": [
+   "Tim Frankeny",
+   "Peter Fontes",
+   "Daniel Tello",
+   "Michael Belk",
+   "Evan Postel",
+   "Mike (Michael) Belk"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'Vol. 1' released Feb 18, 2012 on 17th Street Records, recorded by Lewis Richards at the studio; Anik Dang executive producer (label-level). 'Volume II' is NOT a 17th Street record (Wright Records / California Sound Studios) \u2014 though Vol. 2 pre-production at the studio is documented (Nov 2014). FULL PASS 2026-11-21: Corroboration: Vol. 1 (Feb 18 2012, 17th Street Records) 'recorded by Lewis Richar",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Cali Conscious": [
+     "Daniel Tello",
+     "Michael Belk"
+    ],
+    "One Draw": [
+     "Tim Frankeny"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": [
+    "Mike Ogities"
+   ]
+  }
+ },
+ "the-outriders": {
+  "name": "The Outriders",
+  "art_id": null,
+  "handle": "theoutridersband",
+  "members": [
+   "Katie Jo Watson",
+   "Lewis Richards",
+   "Alex Vo",
+   "Adrian Olmos",
+   "Anthony Kochis"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "A 17th St. Records acoustic trio; recorded some songs at the studio, gigged heavily in 2014, and broke up. Lineup is a quartet, not a trio: Katie Jo Watson, Lewis Richards, Alex Vo, and Anthony Kochis (drums, owner-confirmed 2026-11-26).",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Happy Tank": [
+     "Alex Vo"
+    ],
+    "Burritos": [
+     "Alex Vo",
+     "Adrian Olmos"
+    ],
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "South Swell Syndicate": [
+     "Lewis Richards"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards"
+    ],
+    "Philieano": [
+     "Lewis Richards"
+    ],
+    "Roots of Mine": [
+     "Adrian Olmos"
+    ],
+    "Sono Vero": [
+     "Anthony Kochis"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-resinators": {
+  "name": "The Resinators",
+  "art_id": null,
+  "handle": "theresinatorsmusic",
+  "members": [
+   "Austin Farrell",
+   "Broc Sanders",
+   "Kevin Cameron",
+   "Kyle Cameron"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Single 'You Got It' (2021) is a verified studio work-match, with Mic Dangerously behind the board per their own post. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-19",
+    "type": "upcoming",
+    "detail": "Winstons OB, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Stepped into @17thstreet and straight ripped through the session.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-side-deal": {
+  "name": "The Side Deal",
+  "art_id": null,
+  "handle": "thesidedeal",
+  "members": [
+   "Charles Colin",
+   "Jerry Harrison",
+   "Jim Cregan",
+   "Stan Frazier",
+   "Joel Owen",
+   "Scott Owen"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Recorded tracks with Lewis Richards at the studio in 2018; worked there with Jerry Harrison in 2019.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Pawn Shop Kings": [
+     "Joel Owen",
+     "Scott Owen"
+    ],
+    "Slaves to Humanity": [
+     "Charles Colin"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-tones": {
+  "name": "The Tones",
+  "art_id": null,
+  "handle": "thetonesband",
+  "members": [
+   "Anthony Velador",
+   "Greyson Weaver",
+   "Matthew Richards",
+   "Reese Morin",
+   "Anthony Marcelo Velador"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Debut album 'Two Weeks Notice' \u2014 12 songs with Lewis Richards \u2014 finished at the studio Jan 27, 2026; title single out Mar 25, 2026. No members named in sources. FULL PASS 2026-11-21: Two Weeks Notice (Tones Records, Mar 25 2026, 12 tracks) \u2014 'Lewis Richards, Producer' credited on tracks incl. 'Endless Supply', 'Quarantine Lovin'', title track.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "show",
+    "detail": "Pro Five Brewing, Upland, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-16",
+    "type": "upcoming",
+    "detail": "The Holding Company, Ocean Beach, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "We did this whole album with Lewis Richards @17thstreetrecording 12 songs. Nothing but bangers! \ud83d\udd28",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-vera-groove": {
+  "name": "The Vera Groove",
+  "art_id": null,
+  "handle": "theveragroove",
+  "members": [
+   "Andres Rodriguez",
+   "Corey Sims",
+   "Johnny Maurer",
+   "Ricky Moore",
+   "Sean Lee",
+   "Stetson Lee"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Recording new music at the studio in 2015 (location pull #6). No members named in sources. FULL PASS 2026-11-21: 2015 ITEM IDENTIFIED \u2014 it is a RESTART/REFORMATION story, not a recording: Arizona State Press, Sept 2015, 'Veragroove are starting again' (page 403-blocked this pass; title/URL verified only). Only other documented 2015 activity: one concert (Jun 19 2015, with The Expendables, Marquee ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Followed by @17thstreet",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Herb N' Life": [
+     "Johnny Maurer"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "thicker-than-thieves": {
+  "name": "Thicker Than Thieves",
+  "art_id": null,
+  "handle": "thickerthanthievesmusic",
+  "members": [
+   "Brian Sykes",
+   "Bucky Springmeier",
+   "Clay McCallum",
+   "David Perez",
+   "Jamin Hazelaar",
+   "Mauricio Mora",
+   "Mauricio Mora",
+   "Mick Kline",
+   "Ryan Kelly",
+   "Taen Peid",
+   "Victor Rojas",
+   "Corrick Watson"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Session-likely batch act confirmed by the user 2026-11-13 as actual studio work. Note: their 'Dance In Heaven' was TRACKED at The Compound Studio, Long Beach \u2014 video production by Anik Dang / 17th Street only. No members named in sources. ROUND 2 (2026-11-22): Corroboration re-confirmed in print: of the Storm Will Pass EP (Nov 2012), 'Storm Will Pass', 'Stronger' and 'Diamonds' 'were produced and ",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Ojo de Buey": [
+     "Victor Rojas"
+    ],
+    "Hi Roots": [
+     "Bucky Springmeier"
+    ],
+    "Through The Roots": [
+     "Corrick Watson"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "thrive": {
+  "name": "Thrive",
+  "art_id": "ART-159",
+  "handle": "thrivetheband",
+  "members": [
+   "Eric Rachmany",
+   "Aaron Borowitz",
+   "Andrew Forgy",
+   "Kenneth Rogers",
+   "Scott Schipper",
+   "Matt Masih",
+   "Dan Herrera",
+   "Greg Medieros",
+   "Matt O'Connor",
+   "Kenny Rogers",
+   "Daniel Herrera"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lewis produced Thrive's 2013 single 'Just Fine' feat. Eric Rachmany at the studio; the album 'Relentless' was mixed by Lewis at 17th Street (tracked at Gadgetbox, Santa Cruz). Label attribution conflict preserved: Discogs marketplace copy shows 17th Street Records; The Pier review prints Thriving Music. FULL PASS 2026-11-21: Relentless tracking was 'mostly at Gadget Box Studios in Santa Cruz' (Bor",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Mystic Roots": [
+     "Scott Schipper"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "tomorrow-s-bad-seeds": {
+  "name": "Tomorrow's Bad Seeds",
+  "art_id": "ART-016",
+  "handle": "tomorrowsbadseeds",
+  "members": [
+   "Al Arnado",
+   "Andre Davis",
+   "Johnny McEwan",
+   "Justin Iannelli",
+   "Mathew McEwan",
+   "Moises Juarez",
+   "Pat Salmon",
+   "Rico De Gallo",
+   "Sean Chapman",
+   "Steve Aguilar"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Internal recording evidence at the studio; user named them among worked-with acts 2026-11-13. No members named in sources.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-25",
+    "type": "show",
+    "detail": "Deep End Live, Redondo Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-05",
+    "type": "upcoming",
+    "detail": "Tiki Bar, Costa Mesa, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-05",
+    "type": "upcoming",
+    "detail": "Garden Amp, Garden Grove, CA",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Ease Up": [
+     "Rico De Gallo",
+     "Justin Iannelli"
+    ]
+   },
+   "co_billed_with": [
+    "Tunnel Vision"
+   ],
+   "worked_with": []
+  }
+ },
+ "tropidelic": {
+  "name": "Tropidelic",
+  "art_id": null,
+  "handle": "tropidelic",
+  "members": [
+   "Bobby \"Chronic\" Markouc",
+   "David \"Pags\" Paglisotti",
+   "James Begin",
+   "Matthew Roads",
+   "Rex Larkman",
+   "Robert Schafer",
+   "Matthew 'Roads' Andrle",
+   "Derek McBryde",
+   "Darrick Willis"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Tour-orbit act (no group page). 21 upcoming shows in tour_dates.json (retrieved 2026-11-16). No members named in sources. FULL PASS 2026-11-21: NONE \u2014 honest negative after a second check across the discography through Royal Grove (2024) and First Light (2026), Ineffable Records. No Lewis Richards / 17th Street credit anywhere. (Hypebot's member scrape listing 'Jim Garibaldi, Pat Shine' as members",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-18",
+    "type": "show",
+    "detail": "Wooly's, Des Moines, IA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-19",
+    "type": "show",
+    "detail": "Atwood Music Hall, Madison, WI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "show",
+    "detail": "The Intersection, Grand Rapids, MI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "show",
+    "detail": "Agora Theater & Ballroom, Cleveland, OH",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-22",
+    "type": "upcoming",
+    "detail": "Electric City, Buffalo, NY",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-27",
+    "type": "upcoming",
+    "detail": "Lincoln Theatre, Raleigh, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "upcoming",
+    "detail": "Tally Ho Theater, Leesburg, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-29",
+    "type": "upcoming",
+    "detail": "Elevation 27, Virginia Beach, VA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "Neighborhood Theatre, Charlotte, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-31",
+    "type": "upcoming",
+    "detail": "Charleston Pour House, Charleston, SC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-02",
+    "type": "upcoming",
+    "detail": "The Grey Eagle, Asheville, NC",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-05",
+    "type": "upcoming",
+    "detail": "Jannus Live, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-06",
+    "type": "upcoming",
+    "detail": "Terra Fermata, Stuart, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-07",
+    "type": "upcoming",
+    "detail": "Colonial Oak Music Park, St. Augustine, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-08",
+    "type": "upcoming",
+    "detail": "Downtown Music Hall, Fort Walton Beach, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-10",
+    "type": "upcoming",
+    "detail": "Terminal West, Atlanta, GA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-11",
+    "type": "upcoming",
+    "detail": "The Basement East, Nashville, TN",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-12",
+    "type": "upcoming",
+    "detail": "Bogart's, Cincinnati, OH",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-13",
+    "type": "upcoming",
+    "detail": "The Machine Shop, Flint, MI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-03-12",
+    "type": "upcoming",
+    "detail": "Hyatt Regency Green Bay, Green Bay, WI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-04",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona (festival), AZ",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-08-05",
+    "type": "upcoming",
+    "detail": "Legend Valley, Thornville, OH",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "tunnel-vision": {
+  "name": "Tunnel Vision",
+  "art_id": null,
+  "handle": "tunnelvisionsc",
+  "members": [
+   "Doug Alani",
+   "Ethan Saxe",
+   "Hayden Hanson",
+   "Jacob Hernandez",
+   "Jason Sandoval",
+   "Liam Robertson",
+   "Matt Risley",
+   "Tanner Payan",
+   "Vitor Campos",
+   "Ed 'Smokey' Beach"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Appeared on Rebel Shakedown's 'Icon'; confirmed by the user 2026-11-13 in the Batch 2 worked-with set. No members named in sources. FULL PASS 2026-11-21: NONE new \u2014 second check: documented album production is James Wisner at Slightly Stoopid's 'The Lab', San Diego (debut) and Cameron Webb at Maple Sound, Santa Ana (Baja Bound). No release credit naming Lewis Richards / 17th Street \u2014 the owner-con",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-02-05",
+    "type": "upcoming",
+    "detail": "Garden Amp, Garden Grove, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Cali Conscious": [
+     "Jason Sandoval"
+    ]
+   },
+   "co_billed_with": [
+    "Tomorrow's Bad Seeds"
+   ],
+   "worked_with": []
+  }
+ },
+ "vibestrong": {
+  "name": "Vibestrong",
+  "art_id": null,
+  "handle": "vibestrongmusic",
+  "members": [
+   "Dread Kennedy",
+   "Rick Gonzales",
+   "Anthony Gallegos",
+   "Glenn Benavidez",
+   "James Sanchez",
+   "Kennedy Peneueta-Peapea",
+   "Tony Man"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Three tracks recorded at the studio: 'Rise', 'Get Up Jam' feat. Dread Kennedy, 'Kings Medley' (2023). No members named in sources. Deep dive 2026-11-21: This Music tracklist recovered \u2014 This Music \u00b7 Rise \u00b7 Fly \u00b7 Cool Love \u00b7 Lift Up \u00b7 Kings Medley (released Jul 17, 2025). \"Get Up Jam\" feat. Dread Kennedy released Nov 5, 2026 (links already in track master). Announced: Rise and Vibes Music Festival ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "villebillies": {
+  "name": "Villebillies",
+  "art_id": "ART-153",
+  "handle": "villebillies",
+  "members": [
+   "Adam Goff",
+   "Brian Cronin",
+   "Demi Demaree",
+   "Derek \"Child\" Monyhan",
+   "Dustin \"Tuck\" Tucker",
+   "Malcolm McLaughlin",
+   "Tim Bernauer",
+   "Stanley 'Demi' Demaree"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "User confirmed 2026-11-13: 'we did villebillies' \u2014 Lewis Richards mixing credit on their studio website entry. (Demi's vocals were recorded at Sound Kitchen, Nashville \u2014 Lewis-circle work elsewhere, not studio work.) Members now on file (full pass 2026-11-21). Their song \"Holy Water\" (2016, title track; produced/engineered/mixed by Lewis Richards) was covered by Alice Cooper on Paranormal (2017), ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "wheeland-brothers": {
+  "name": "Wheeland Brothers",
+  "art_id": null,
+  "handle": "wheelandbrothers",
+  "members": [
+   "Ian Foreman",
+   "Marcus Agundez",
+   "Kaitlyn Weathers",
+   "Travis Wheeland",
+   "Nate Wheeland",
+   "Nate 'Frogg' Wheeland",
+   "Eric Bumb",
+   "Marcus Agundes"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "2020 album sessions at the studio documented song by song; recording there again in 2026. The brothers themselves are NOT named as individuals in any source checked \u2014 the group is known by its band name.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-31",
+    "type": "upcoming",
+    "detail": "Foxy's, Jost Van Dyke, British Virgin Islands",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-02",
+    "type": "upcoming",
+    "detail": "Fort Lauderdale Beach Park, Fort Lauderdale, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Shout out to Lew Richards at @17thstreetrecording for helping us bring the music to life in a way we once only dreamed of.",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Ian Foreman"
+    ],
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Ryan Heflin": [
+     "Marcus Agundes"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "white-glove-service": {
+  "name": "White Glove Service",
+  "art_id": null,
+  "handle": "wgsmusic",
+  "members": [
+   "Casey Sullivan",
+   "Jake Caswell",
+   "Stilz Stoudamire",
+   "Aaron Kipper",
+   "Andrew Knoblauch",
+   "Greg Rodriguez",
+   "Jose Esparza",
+   "Clayton"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "On Lewis Richards's dub-remix client list in the studio's own 2020 post \u2014 attested studio work. No members named in sources. Independent corroboration (event bio, retrieved 2026-11-21): 'they released an E.P. recorded by Sublime & Dirty Heads producer Lewis Richards, which was provided to anybody who attended a live show' \u2014 matches the sweep's account of the giveaway EP (its title remains on the L",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Rebel Shakedown": [
+     "Casey Sullivan"
+    ],
+    "Burritos": [
+     "Casey Sullivan"
+    ],
+    "Seedless": [
+     "Casey Sullivan"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "zen-robbi": {
+  "name": "Zen Robbi",
+  "art_id": "ART-156",
+  "handle": "zenrobbi",
+  "members": [
+   "Mic De La Torre",
+   "Scotty Boy",
+   "Scott Wittenberg",
+   "Timmy Baker",
+   "Jamie Bullock",
+   "Timmy 'Too Tall' Baker"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "'Lazy Boy' single came out on 17th Street Records in 2015; album 'Dead Man's Hand'. 'Heavy Lies the Crown' finished at the studio. FULL PASS 2026-11-21: Date variant flagged: Mic's own discography dates Heavy Lies the Crown 2010 (registry: finished at the studio Dec 2009 \u2014 completion vs release years, preserve both). His discography also credits him singer/songwriter/guitarist/producer/engineer on",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Jelly of the Month Club": [
+     "Mic De La Torre",
+     "Scott Wittenberg"
+    ],
+    "LeFroy": [
+     "Scotty Boy"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "burritos": {
+  "name": "Burritos",
+  "art_id": null,
+  "handle": "burritostheband",
+  "members": [
+   "Adrian Olmos",
+   "Alex Vo",
+   "Casey Sullivan",
+   "Ian Foreman",
+   "Katie Jo Sullivan",
+   "Shay Pino"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Sublime tribute act Anik named for the shows sweep (2026-11-17); shows from their own posts + website.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-25",
+    "type": "show",
+    "detail": "Brewery X, Anaheim, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-29",
+    "type": "upcoming",
+    "detail": "The Lighthouse, Huntington Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-12",
+    "type": "upcoming",
+    "detail": "Private Event, Orange County, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-16",
+    "type": "upcoming",
+    "detail": "The Pour House, Paso Robles, CA",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Ian Foreman"
+    ],
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Philieano": [
+     "Ian Foreman"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Happy Tank": [
+     "Alex Vo"
+    ],
+    "The Outriders": [
+     "Alex Vo",
+     "Adrian Olmos"
+    ],
+    "Rebel Shakedown": [
+     "Casey Sullivan"
+    ],
+    "White Glove Service": [
+     "Casey Sullivan"
+    ],
+    "Seedless": [
+     "Casey Sullivan",
+     "Shay Pino"
+    ],
+    "Roots of Mine": [
+     "Adrian Olmos"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "jake-hitt": {
+  "name": "Jake Hitt",
+  "art_id": null,
+  "handle": "jakehittmusic",
+  "members": [
+   "Jake Hitt"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo acoustic one-man band; strong-candidate identity for Anik's 'jake hitting' (2026-11-17 sweep); Thanksgiving Eve 2026 show caught from the venue's post.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-25",
+    "type": "show",
+    "detail": "Avila's El Ranchito, Corona del Mar, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "testimonial",
+    "detail": "I remember we tracked everything live and even recorded a music video simultaneously! Such a fun, organic experience with Lew, Ian Foreman and Nick Sabia. We created that record from scratch in one afternoon like Gs",
+    "source": "artist's own Instagram DM to @17thstreet (2026-11-28, reply to the studio's private bio fact-check DM; logged in goal files/dm-replies-archive-2026-11-28.md)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "dm_reply",
+    "detail": "Replied to the studio bio fact-check DM: confirmed live tracking session with Lew, Ian Foreman, Nick Sabia; quote banked as testimonial.",
+    "source": "IG DM (dm-replies-archive-2026-11-28.md)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "kyle-smith": {
+  "name": "Kyle Smith",
+  "art_id": null,
+  "handle": "kylesmithjams",
+  "members": [
+   "Kyle Smith",
+   "Chris Nishida",
+   "Scotty Beatz"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Reggae act found in the artist-pages sweep; Nov 2026 Florida dates from his own posts.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-17",
+    "type": "show",
+    "detail": "venue TBA, St. John, USVI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "show",
+    "detail": "venue TBA, Satellite Beach, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-29",
+    "type": "upcoming",
+    "detail": "venue TBA, St. Petersburg, FL",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-12-02",
+    "type": "upcoming",
+    "detail": "venue TBA, Key West, FL",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "through-the-roots": {
+  "name": "Through The Roots",
+  "art_id": null,
+  "handle": "throughtheroots",
+  "members": [
+   "Brady O'Rear",
+   "Calvin Canha",
+   "Evan Hawkins",
+   "Corrick Watson",
+   "Ekona Ravey"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Reggae act; Jan 30 2027 Thunder Valley + Feb 19 2027 Belly Up shows merged from the scanner (2026-11-18). FULL PASS 2026-11-21: NONE \u2014 honest negative after a second check. Departure (2020) credits (band's own IG back-cover post): produced by J.L.L. and Through The Roots, mixed by Niko Marzouca and Robert Marks, mastered by Chris Gehringer. No Lewis Richards / 17th Street credit in any route tried",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-12-10",
+    "type": "upcoming",
+    "detail": "The Harp, Ocean Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "Thunder Valley Casino Resort, Lincoln, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-19",
+    "type": "upcoming",
+    "detail": "Belly Up Tavern, Solana Beach, CA",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Natural Vibrations": [
+     "Ekona Ravey"
+    ],
+    "Thicker Than Thieves": [
+     "Corrick Watson"
+    ]
+   },
+   "co_billed_with": [
+    "Common Kings",
+    "Fortunate Youth"
+   ],
+   "worked_with": []
+  }
+ },
+ "kbong": {
+  "name": "KBong",
+  "art_id": null,
+  "handle": "kbongmusic",
+  "members": [
+   "KBong",
+   "Kevin Bong"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo project of Kevin Bong (Stick Figure); Belly Up shows Nov 20-21 2026 from his own posts. FULL PASS 2026-11-21: Soul Remedy (with Johnny Cosmic) recorded in May 2025 at 17th Street Recording \u2014 caption says song originated at Red Rocks April performance, 'was recorded in May at 17th Street Recording'; no additional KBong 17th Street work documented in this pass beyond Soul Remedy / its parent al",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-20",
+    "type": "show",
+    "detail": "Belly Up Tavern, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-21",
+    "type": "show",
+    "detail": "Belly Up Tavern, San Diego, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-28",
+    "type": "upcoming",
+    "detail": "Da Playground, Maui, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-29",
+    "type": "upcoming",
+    "detail": "Willie's, Big Island, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-30",
+    "type": "upcoming",
+    "detail": "Porter Pavilion, Kauai, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-01-31",
+    "type": "upcoming",
+    "detail": "Republik, Oahu, HI",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-18",
+    "type": "upcoming",
+    "detail": "Neptune Theatre, Seattle, WA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-19",
+    "type": "upcoming",
+    "detail": "Wonder Ballroom, Portland, OR",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-20",
+    "type": "upcoming",
+    "detail": "Midtown Ballroom, Bend, OR",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-02-23",
+    "type": "upcoming",
+    "detail": "Cargo, Reno, NV",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2027-04-03",
+    "type": "upcoming",
+    "detail": "Reggae Rise Up Arizona (festival), Tempe, AZ",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Stick Figure": [
+     "Johnny Cosmic",
+     "KBong"
+    ]
+   },
+   "co_billed_with": [
+    "Fortunate Youth",
+    "KBong & Johnny Cosmic"
+   ],
+   "worked_with": []
+  }
+ },
+ "shakamon": {
+  "name": "Shakamon",
+  "art_id": null,
+  "handle": "shakamonofficial",
+  "members": [
+   "Shakamon"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Studio client (owner-named worked-with, 2026-11-13); 'Love Together' released by 17th Street Records May 30, 2026 per Qobuz. Gap-fill 2026-11-21: Shakamon is a SOLO artist (Aaron Tufono) with unnamed backing musicians \u2014 the act has no band members to find. FULL PASS 2026-11-21: New session-grade sighting not in the registry: F!sh's Nov 13, 2025 Instagram post for the single 'Roosevelt' (F!sh feat.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-18",
+    "type": "show",
+    "detail": "The Love Song Bar, Los Angeles, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "jahtiva": {
+  "name": "Jahtiva",
+  "art_id": null,
+  "handle": "jahtivareggae",
+  "members": [
+   "Fully Fullwood",
+   "Tony Chin",
+   "Mia Jativa",
+   "Mario Jativa",
+   "Henry Lopez",
+   "Tuuri Sampo",
+   "Cory Mahoney",
+   "Derek Waldmann"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Her own site (jahtiva.com): 'Ghost Train' (fall 2025) produced by Lewis Richards at 17th Street Recording Studios; her EP M.I.A. was mixed and produced by Lewis. Previously in the corpus only as a testimonial voice. Deep dive 2026-11-21: M.I.A. EP tracklist (jahtiva.com): High Maintenance Girl \u00b7 June Gloom \u00b7 Why You Gotta Go \u00b7 Big Bad Man \u00b7 Raving \u00b7 Let's Get Together (co-written with Johnny Osbou",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": null,
+    "type": "testimonial",
+    "detail": "Thank you so much to Lew @17thstreetrecording for always making the magic happen in the studio\u2728",
+    "source": "artist's own Instagram post (session-day socials pass, 2026-11-17)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Dubbest": [
+     "Cory Mahoney"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "stranger": {
+  "name": "Stranger",
+  "art_id": "ART-144",
+  "handle": null,
+  "members": [
+   "David Ornelas",
+   "Nolan Clark",
+   "Daniel Montgomery",
+   "Aaron Hudson",
+   "E.N Young",
+   "Donald Carter",
+   "Nolan Gregory Clark",
+   "Arthur Tilley",
+   "Ian Young"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "The Pier (July 2011 album roundup): World Underground was recorded at Studio West, 17th Street (Costa Mesa), and the band's Chula Vista studio (split location). Catalog ART-144; graph node added 2026-11-19.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "lukup": {
+  "name": "Lukup",
+  "art_id": null,
+  "handle": "lukup_music",
+  "members": [
+   "Kobe James Wood"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "His own IG post (May 20, 2025): 'Give You Tomorrow' recorded at the studio with producer Lewis Richards, feat. Chris Tinoco. Previously only an association mention inside the Dub Posse record. FULL PASS 2026-11-21: Lewis Richards is a credited COMPOSER on Blessing in the Skies (2023) tracks \u2014 title track: 'Composers: Kobe Wood - Lewis Richards'; 'Wild Animals': composers include Lewis Richards; al",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-current": {
+  "name": "The Current",
+  "art_id": null,
+  "handle": "thecurrentcoachellavalley",
+  "members": [
+   "Landon Elorie"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Their own FB post (Aug 29, 2026): 'going back to 17th Street,' working alongside Ronnie King and Lewis Richards. Also tagged in Lewis's Nov 3, 2026 session post (@thecurrentcoachellavalley) alongside Lifeline HB, Ronnie King and Luciano Tirri \u2014 present in the room for that session. Handle added to scanner Tier 1 on Anik's naming, 2026-11-21. Deep dive 2026-11-21: the new single features Kino McQue",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-10-11",
+    "type": "show",
+    "detail": "Jam in the Ram (@ramtrucks promo)",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-07",
+    "type": "show",
+    "detail": "Fields of Valor, Cathedral City Community Amphitheater, Cathedral City, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Followed by @17thstreet",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": [
+    "Ronnie King"
+   ]
+  }
+ },
+ "arden-park-roots": {
+  "name": "Arden Park Roots",
+  "art_id": null,
+  "handle": "ardenparkroots",
+  "members": [
+   "Josh Dickel",
+   "Tyler Campbell",
+   "Nick Ledoux",
+   "Spencer Murphy",
+   "Jason Duvall",
+   "Eric Vankleberry",
+   "David Jordan",
+   "Jonny Snickerpippitz",
+   "Tyler Thomas Campbell"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. FULL PASS 2026-11-21: NO_TIE corroborated for the 4th album: Burning the Midnight Oil was 'recorded out of Pus Cavern in Sacramento, CA with producer Joe Johnston' \u2014 a different studio/producer, not 17th Street/Lewis Richards. ROUND 2 (2026-11-22): NO_TIE corroborated for the 4th album: Burning the Midnight Oil wa",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-b-foundation": {
+  "name": "The B Foundation",
+  "art_id": null,
+  "handle": "thebfoundation",
+  "members": [
+   "Jason Moorehead",
+   "Gyl Bonus",
+   "Patrick Stevenson",
+   "Ian McGrath",
+   "Pat Stevenson"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. FULL PASS 2026-11-21: Corroboration: 'Take Some Time' was 'their last single release\u2026 in 2010' (The Pier) \u2014 matches the registry tie date. Later album 'Wrap It Up!' (2021, per Viberate) carries NO 17th Street credit in any source.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "coral-thief": {
+  "name": "Coral Thief",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Justin Crane",
+   "David Baty",
+   "Chris Howells",
+   "Christopher Hicks",
+   "Troy Hite",
+   "Remy Mark",
+   "Mark LeBlanc",
+   "Jon Moir",
+   "Owen McDonald",
+   "Randy Delmont",
+   "David James Baty",
+   "Mark David Leblanc"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "hi-roots": {
+  "name": "Hi Roots",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Bucky",
+   "Nohea",
+   "Andrei Galvez",
+   "Bucky Springmeier",
+   "Francisco 'Cizflow' Oldmen-Kam",
+   "Andy Bleiler",
+   "Paul Milbury",
+   "Andrew Ackerly",
+   "James Mortensen",
+   "Kevin Bong (KBong)"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Candidate handle @hirootsmusic remains UNVERIFIED (ReverbNation/site slug only; no source pairs it as their IG). FULL PASS 2026-11-21: Contemporaneous corroboration of the studio relationship around the EP: The Pier's Mar 9, 2012 live review reports HI Roots members talking backstage about 'recording a new album a",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Thicker Than Thieves": [
+     "Bucky Springmeier"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "mystic-roots": {
+  "name": "Mystic Roots",
+  "art_id": null,
+  "handle": "mysticrootsband",
+  "members": [
+   "Scotty",
+   "Coot Wyman",
+   "Katherine Ramirez",
+   "Dane Lundy",
+   "Alec Wheatley",
+   "Marko Photinos",
+   "Korey Ross",
+   "Keith Townsend Jr.",
+   "Scott Schipper",
+   "Dayna Wyman"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Thrive": [
+     "Scott Schipper"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "shoreline-rootz": {
+  "name": "Shoreline Rootz",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Dana Ralston",
+   "Ryan Thorpe",
+   "Scott Clayton",
+   "Jonam LeBlanc",
+   "Carlos (surname not located)",
+   "Jeff (surname not located)",
+   "Ashley Lee"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "hazmatt": {
+  "name": "Hazmatt",
+  "art_id": null,
+  "handle": "hazmattmusic",
+  "members": [
+   "Matt Allen",
+   "Ryan Flores",
+   "Darryl Brown",
+   "Aaron Smith",
+   "Matthew Scott Allen",
+   "Ryan Nicholas Flores",
+   "Darryl 'D-Rail' Brown"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Members merged from sources naming the San Diego act \"Hazmatt\" (The Pier) \u2014 likely the same act under a shorter name; unconfirmed. Renamed Hazmat Reggae -> Hazmatt 2026-11-21 (sweep batch 12): identity settled by exact member match; contacts spelling preserved here. FULL PASS 2026-11-21: NO 17th Street tie \u2014 recon",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Ease Up": [
+     "Darryl Brown"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "one-world-collision": {
+  "name": "One World Collision",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Michael Kelly"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "waiting-for-green": {
+  "name": "Waiting for Green",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Drew Dockerill",
+   "AJ Larson",
+   "Rafael Britto",
+   "Derek Hall",
+   "Danny Morledge",
+   "James Kirby",
+   "Kyle Barnett",
+   "Pier Salami",
+   "Danny Moreledge"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Name correction (gap-fill 2026-11-21): the act's actual name is WAIT FOR GREEN (FSU Tallahassee, 2006); registry name preserved from Anik's contacts. No IG located.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "victims-of-the-carousel": {
+  "name": "Victims Of The Carousel",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Alan (Rocket)"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "rapscallions": {
+  "name": "RapScallions",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Chris Clemence",
+   "Sergio Ochoa",
+   "Dario Forzato",
+   "James Forsberg",
+   "Matt Still",
+   "Adam Fisher"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Caution (gap-fill 2026-11-21): @theerapscallions is a DIFFERENT act (San Diego duo) \u2014 do not merge. This act's IG not located.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "core-10": {
+  "name": "Core 10",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Chris Dorame",
+   "David Silveria",
+   "Duncan Nisbet",
+   "Sean Lenhoff",
+   "Joe Taback",
+   "Ronnie King"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Buddy Princeton and the Incorruptibles": [
+     "Ronnie King"
+    ],
+    "Lifeline HB": [
+     "Ronnie King"
+    ],
+    "South Swell Syndicate": [
+     "Ronnie King"
+    ],
+    "Stone Ave Revue": [
+     "Ronnie King"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "elwood-james-band": {
+  "name": "Elwood James Band",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Vincent Vescio",
+   "Dennis James",
+   "Danny Wagz",
+   "Vinnie Vescio",
+   "Dan Wagman"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "robert-jon-the-wreck": {
+  "name": "Robert Jon & The Wreck",
+  "art_id": null,
+  "handle": "robertjonandthewreck",
+  "members": [
+   "Robert Jon Burrison",
+   "Andrew Espantman",
+   "Warren Murrel",
+   "Henry James Schneekluth",
+   "Jake Abernathie",
+   "Steve Maggiora",
+   "David Pelusi",
+   "Kristopher Butcher",
+   "Kyle Michael Neal",
+   "Nick Phakpiseth",
+   "Derrick Wong"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. The band's actual name is Robert Jon & The Wreck (Anik's contacts spelling was \"Robert John And The Wreck\").",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "buddy-princeton-and-the-incorruptibles": {
+  "name": "Buddy Princeton and the Incorruptibles",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Buddy Princeton",
+   "Ronnie King",
+   "Lewis Richards",
+   "John Ferraro",
+   "Jon Barnes",
+   "Victor Orlando"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "South Swell Syndicate": [
+     "Lewis Richards",
+     "Ronnie King"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards",
+     "Ronnie King"
+    ],
+    "Philieano": [
+     "Lewis Richards"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ],
+    "Lifeline HB": [
+     "Ronnie King"
+    ],
+    "Core 10": [
+     "Ronnie King"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "bad-neighborz": {
+  "name": "Bad Neighborz",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Erik Trogisch",
+   "Jay Crew",
+   "Caleb Wilborn"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Anik confirmed 2026-11-19 (\"yeah thats probably them\") that the \"Bad Neighbors\" in his contacts is this San Diego band, spelled Bad Neighborz; members merged from the San Diego Reader band profile. Identity graded probable on his wording. Caution (gap-fill 2026-11-21): @thebadneighborss is a different, current Isl",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-ragbirds": {
+  "name": "The Ragbirds",
+  "art_id": null,
+  "handle": "theragbirds",
+  "members": [
+   "Randall Moore",
+   "Erin Zindle",
+   "TJ Zindle",
+   "Shannon Wade",
+   "Loren Kranz",
+   "Dan Jones",
+   "Jon Brown"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Candidate handle @erinzindleandtheragbirds is PROBABLE (their own Linktree slug) but no source prints the full IG URL \u2014 not merged as a link. ROUND 2 (2026-11-22): Status note: the band played a billed 'final show' Jun 28 2025 (Smiling Acres, per their Facebook); Erin Zindle now performs in Ember & Ash. Registry s",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "product-the-band": {
+  "name": "Product The Band",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Chase Cavitt",
+   "Christian Guimont",
+   "Steven Barger",
+   "Rex Costales"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Caution (gap-fill 2026-11-21): the Minneapolis \"Products Band\" (@products.band) is a DIFFERENT act \u2014 do not merge.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "blade-of-grass": {
+  "name": "Blade of Grass",
+  "art_id": null,
+  "handle": "bladeofgrassmusic",
+  "members": [
+   "Josh Murphy",
+   "Mike Hurst",
+   "Amos Przekaza"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Anik first said 2026-11-19 that his Blade of Grass contact is the LA band, then immediately hedged (\"i think idk\") \u2014 identity UNCONFIRMED. Lineup merged provisionally from the LA act's ETXE Records page and flagged; do not treat as settled. FULL PASS 2026-11-21: Identity evidence NEW: the Costa Mesa incarnation an",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "deen-jihad": {
+  "name": "Deen Jihad",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Nasir Akmal"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "dub-passenjah": {
+  "name": "Dub PassenJah",
+  "art_id": null,
+  "handle": "dubpassenjah",
+  "members": [
+   "Scott Anthony"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. FULL PASS 2026-11-21: NOT a studio tie \u2014 discography correction only: the registry's 'no commercial release located' is superseded. AllMusic lists a Dub Passenjah release 'Keep on Moving' (digital download, Ragamuffin), and he is a featured artist on Clear Conscience's 'In To History' (2009) \u2014 'Inna Mi Garden (fea",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "motorgunhotel": {
+  "name": "MotorGunHotel",
+  "art_id": null,
+  "handle": "mghband365",
+  "members": [
+   "Jimmy Craig",
+   "Travis Dunn",
+   "Wendy Rose"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. Caution (gap-fill 2026-11-21): @motorhotelmusic is a DIFFERENT act (\"MOTOR HOTEL\") \u2014 do not merge. This act is active again (Stages, Santa Ana, Jul 11, 2026). FULL PASS 2026-11-21: No 17th Street / Lewis Richards tie located. New discography fact correcting the registry's 'no releases located': the act HAS a relea",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "okt": {
+  "name": "OKT",
+  "art_id": null,
+  "handle": "oktofficial",
+  "members": [
+   "Okt Mike Sullivan",
+   "Phil Montano",
+   "Aram Gonzalez",
+   "Jesse Gonzales",
+   "Ralph Licea",
+   "Roman Brambilia",
+   "Randy Carmona"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. FULL PASS 2026-11-21: No 17th Street / Lewis Richards tie located. OC Weekly corroborates the registry's cross-link note: for the track 'Robbery' the band 'were joined by Nick Papageorge of fellow Anaheim-based band Solution' \u2014 person-level only, no studio/producer credit anywhere for the album (label: Sullen Musi",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-buckthorn-brothers": {
+  "name": "The Buckthorn Brothers",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Kyle Fletcher",
+   "Tanner Brown"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "roots-high-power-sound-system": {
+  "name": "Roots High Power Sound System",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Carlos Culture",
+   "Carlos Torres"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "pimps-of-guitar-pog": {
+  "name": "Pimps of Guitar - POG",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Harry Price"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet. FULL PASS 2026-11-21: SOLE MEMBER IDENTITY CORROBORATED (new): the contacts-only 'Harry Price' is very probably the Harry Price documented as a close associate of Lewis Richards and Eric Wilson \u2014 Alex Cosper's 'Indie Revelations' (Playlist Research) quotes 'my friend Harry Price, who I've recorded with at his stud",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "elu-the-dust": {
+  "name": "Elu The Dust",
+  "art_id": null,
+  "handle": "eluthedust",
+  "members": [
+   "Kevin Leon Smith",
+   "Dereck Blackman",
+   "John McKnight",
+   "Josh Tanner",
+   "Kevin Smith"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "katastro": {
+  "name": "Katastro",
+  "art_id": null,
+  "handle": "katastro",
+  "members": [
+   "Tanner Riccio",
+   "Andy Chaves",
+   "Andrew Stravers",
+   "Ryan Weddle"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "In Anik's contacts (mined 2026-11-19); in-orbit act \u2014 no studio work documented yet.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "phat-reggae-dub-status": {
+  "name": "Phat Reggae Dub Status",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Josh Ullrich",
+   "Daniel Castaneda",
+   "Brad Janelli",
+   "Justin Quarress",
+   "Eric Roebuck",
+   "Roman Brambila"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "On the studio's own 2012 clients list (Wayback, claim-only) AND in Anik's contacts (member contact Josh Ullrich, 'Josh Phat reggae dub') \u2014 two independent signals the relationship exists; specific work still undocumented.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Rebel Shakedown": [
+     "Josh Ullrich"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "doug-means-project": {
+  "name": "Doug Means Project",
+  "art_id": null,
+  "handle": "dougmeansproject",
+  "members": [
+   "Doug Means",
+   "Justin Doug means bass",
+   "Zach Green"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "The Pier (Jul 6, 2011): 'The first 11 tracks were recorded over at 17th Street Studios with Lewis Richards' (album 2.0). Also in Anik's contacts (Doug Means, vocals). Flagged in creative dig #141; graph node added 2026-11-19. FULL PASS 2026-11-21: Full 2.0 tracklist RECOVERED (registry said only 'Benjamin Franklins' was individually named): the band's own site lists all 14 \u2014 1 What Will Be, 2 Foun",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "mike-pinto": {
+  "name": "Mike Pinto",
+  "art_id": null,
+  "handle": "mikepintomusic",
+  "members": [
+   "Mike Pinto",
+   "Todd Elrod",
+   "Matt Brein",
+   "Max O'Leary",
+   "Michael Paul Pinto",
+   "Josh Molle (printed 'Josh Moll\u00e9' on Discogs)"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "The Pier / San Diego Reader (dig #141): The West Is Still Wild EP produced by Lewis Richards at 17th Street; Truthful Lies (2013) included tracks by Lewis at the studio. In Anik's contacts as 'Mike Pinto Band' (Todd Elrod). Graph node added 2026-11-19. FULL PASS 2026-11-21: The West Is Still Wild EP: 'The EP was produced by Lewis Richards and recorded at 17th Street Studios in Costa Mesa' \u2014 indepe",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Natural Vibrations": [
+     "Max O'Leary"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "philieano": {
+  "name": "Philieano",
+  "art_id": null,
+  "handle": "philieano",
+  "members": [
+   "Ian Foreman",
+   "Mike Long",
+   "Lewis Richards"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo act of the person Philieano (performs_as wired via people_links.json). Skunk Records artist, Long Beach.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Ian Foreman",
+     "Lewis Richards"
+    ],
+    "Cali Conscious": [
+     "Ian Foreman"
+    ],
+    "Burritos": [
+     "Ian Foreman"
+    ],
+    "Wheeland Brothers": [
+     "Ian Foreman"
+    ],
+    "Long Beach Dub Allstars": [
+     "Ian Foreman"
+    ],
+    "Fluid Foundation": [
+     "Ian Foreman"
+    ],
+    "Low Budget": [
+     "Ian Foreman"
+    ],
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards"
+    ],
+    "The Sunspots": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "freestyle-fellowship": {
+  "name": "Freestyle Fellowship",
+  "art_id": null,
+  "handle": "freestylefellowship",
+  "members": [
+   "Aceyalone",
+   "Myka 9",
+   "P.E.A.C.E.",
+   "Self Jupiter",
+   "J Sumbi",
+   "M.D. Himself"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "LA underground hip-hop group (Good Life Cafe / Project Blowed). Not in the reconciled catalog (no ART id); added to the orbit registry on Anik's 2026-11-21 owner statement. Discography (group): To Whom It May Concern... (1991), Innercity Griots (1993), Temptations (2001), Shockadoom EP (2002), The Promise (2011) \u2014 none tied to the studio. Anik (2026-11-21) first described the Fellowship member he ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-sunspots": {
+  "name": "The Sunspots",
+  "art_id": null,
+  "handle": "sunspotssoul",
+  "members": [
+   "Lewis Richards",
+   "Christian Erik",
+   "Jamey Dekofsky",
+   "Saydee Cleo",
+   "Christian Erik Provensen",
+   "Zeb Dekofsky"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Lewis Richards's own retro-soul project: he brought a collection of soul-inspired songs to vocalist Christian Erik. Debut single 'Cut To The Chase' released June 5, 2026; second single 'The World Can Be Beautiful' followed in 2026. Press: Fresh HipHop RNB, We Write About Music, LA On Lock (both singles reviewed), Conversations About Her. IG @sunspotssoul. Found in creative dig part 2 (pairing #141",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Headshine": [
+     "Jamey Dekofsky"
+    ],
+    "Stone Wing": [
+     "Lewis Richards"
+    ],
+    "South Swell Syndicate": [
+     "Lewis Richards"
+    ],
+    "Buddy Princeton and the Incorruptibles": [
+     "Lewis Richards"
+    ],
+    "One Draw": [
+     "Lewis Richards"
+    ],
+    "Stone Ave Revue": [
+     "Lewis Richards"
+    ],
+    "Philieano": [
+     "Lewis Richards"
+    ],
+    "The Outriders": [
+     "Lewis Richards"
+    ],
+    "Fistful of Leaves": [
+     "Christian Erik"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "lifeline-hb": {
+  "name": "Lifeline HB",
+  "art_id": null,
+  "handle": "lifelinehb",
+  "members": [
+   "Roberto Escalera",
+   "Heemok Kim",
+   "Miranda Mejia",
+   "Brian Munoz",
+   "Gustavo Perez",
+   "Ronnie King",
+   "Luciano Guigino",
+   "Kris Pennington",
+   "Trudi Pallass",
+   "Luciano Tirri"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Huntington Beach act (HB = Huntington Beach). Members not yet named in sources checked \u2014 their lead guitarist fronts a covers side act (@riceandbeans.band). Active live: Hurricane's Bar (HB) dates incl. the Darker Waves official pre-party, Nov 2026. Named by Anik 2026-11-21 (fold-in pairing #177) \u2014 they had session evidence on file but no registry record. Shows (deep dive): Darker Waves Official P",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-13",
+    "type": "show",
+    "detail": "Hurricane's Bar & Grill, Huntington Beach, CA",
+    "source": "orbit shows.json"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Buddy Princeton and the Incorruptibles": [
+     "Ronnie King"
+    ],
+    "South Swell Syndicate": [
+     "Ronnie King"
+    ],
+    "Core 10": [
+     "Ronnie King"
+    ],
+    "Stone Ave Revue": [
+     "Ronnie King"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "the-sound-council": {
+  "name": "The Sound Council",
+  "art_id": null,
+  "handle": "thesoundcouncil",
+  "members": [
+   "Stephen Chin",
+   "Scotty Coats"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Costa Mesa collective of DJs, archivists and music obsessives running a reissue label: limited 7-inch 45 pressings (100-copy runs) of rare modern soul / boogie \u2014 Chuck Bynum (Dec 2025), O-Ryley feat. Kellee Patterson (TSC-003, Feb 2026), Creative Power (May 2026), Summer Jams Vol. One compilation (Jul 31, 2026), George Butts 'I Love You So Much' (TSC-005, Aug 2026). Played on NTS Radio (Jun 2026).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "mix-mob": {
+  "name": "Mix Mob",
+  "art_id": null,
+  "handle": "mixmobmusic",
+  "members": [
+   "Ryan Weaver",
+   "Matt Rowe",
+   "James Luz",
+   "Dread Kennedy",
+   "Greg Kellen",
+   "Mike Counts",
+   "Taylor J. Hardin"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "San Diego reggae-rock band founded 1996 (Fresno roots); debut So Cal Drunks (2002, Suburban Noize); broke up ~2004, reformed \u2014 Paradise Found EP (2019, vault material). Named by Anik 2026-11-21 (fold-in pairing #180); missing from the registry and the sweep entirely. FULL PASS 2026-11-21: Corroboration of the known tie from the band's own site: 'Much of the new material was created alongside produ",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "earthstrong": {
+  "name": "Earthstrong",
+  "art_id": null,
+  "handle": "earthstrong506",
+  "members": [
+   "Marco Villalta",
+   "Luis Carlos Cordoba",
+   "V\u00edctor Rojas",
+   "Javier Mart\u00ednez",
+   "Pedro Le\u00f3n"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Costa Rican reggae band (@earthstrong506; 506 = Costa Rica). Ronnie King's friends \u2014 his Nov 20, 2026 post: 'My friends from Costa Rica \u2014 every time they're in town, I'm there!' Named by Anik 2026-11-21 (fold-in pairing #180).",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "conkarah": {
+  "name": "Conkarah",
+  "art_id": null,
+  "handle": "conkarah",
+  "members": [
+   "Conkarah"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo-artist act record for the Excita sessions; the person record carries the biography. Named/spelling settled 2026-11-21 (#180); studio tie owner-confirmed same night (#181). ROUND 2 (2026-11-22): his live verified IG is @conkarah; @conkarahmusic is a legacy handle.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "hook-em-up-records": {
+  "name": "Hook Em Up Records",
+  "art_id": null,
+  "handle": null,
+  "members": [],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Huntington Beach label named by Anik 2026-11-21 (fold-in pairing #181). No public footprint located in the 2026-11-21 web check (the HB label the search surfaces is Hostage Records \u2014 different). NOT the same as Hook Um Records Inc. (Anthony Christopher / Mr. Hvndsome, already in the pairing log) unless Anik says so. People/roster unknown.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "dave-powell": {
+  "name": "Dave Powell",
+  "art_id": null,
+  "handle": "davevpowell",
+  "members": [
+   "Dave Powell"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo act record for the 2024 single. Named by Anik 2026-11-21 (fold-in pairing #182). Deep dive 2026-11-21: full name David Vincent Powell (Deezer composer credit; the single's writers print as Monica Lynn Thiede / David Vincent Powell / Lewis Michael Richards / Nicholas John Sabia). His site states he is CURRENTLY working on a new Country/Southern Rock & Blues EP with Lewis Richards and Nick Sabi",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Fighting Smokey Joe": [
+     "Dave Powell",
+     "Monica Thiede"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "fighting-smokey-joe": {
+  "name": "Fighting Smokey Joe",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Monica Thiede",
+   "Dave Powell",
+   "Tim Baker",
+   "Lu Rodriguez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Dave Powell's reggae-rock band (formed 2008/2010, Bay Area). Surfaced in the 2026-11-21 deep dive (pairing #183). Till The Morning EP (2013) was produced by Arne Frager at The Plant \u2014 no tie. FULL PASS 2026-11-21: Corroboration of registry full-album tie from the band's own site: 'In 2015, Fighting Smokey Joe released their first full-length album Never Gonna Be The Same with Producer Lewis Richar",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Dave Powell": [
+     "Dave Powell",
+     "Monica Thiede"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "ryan-heflin": {
+  "name": "Ryan Heflin",
+  "art_id": null,
+  "handle": "ryanheflinmusic",
+  "members": [
+   "Ryan Heflin",
+   "Mar\u00eda Jos\u00e9 Insuasti Ferreira",
+   "Yayo Morales",
+   "Christopher Tinoco",
+   "Marcus Agundes"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo act record for the Lewis-produced single; person record carries the biography.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Christopher Tinoco"
+    ],
+    "Wheeland Brothers": [
+     "Marcus Agundes"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "swingin-johnny": {
+  "name": "Swingin' Johnny",
+  "art_id": null,
+  "handle": "swinginjohnny",
+  "members": [
+   "Swingin' Johnny",
+   "John Griffin IV"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo/band act record; person record under Swingin' Johnny (John Griffin IV). FULL PASS 2026-11-21: 'Concrete Jungle' is a COVER of The Specials' song (co-writer Roderick James Byers = Roddy Radiation) \u2014 registry wording should say studio-produced COVER recording. DATE CONFLICT: documented commercial release is 2023 (Deezer single date 11-07-2023; Shazam 'Concrete Jungle - Single, 2023') vs registr",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "big-mountain": {
+  "name": "Big Mountain",
+  "art_id": null,
+  "handle": "bigmountainband",
+  "members": [
+   "Kino McQueeney",
+   "Joaquin McWhinney",
+   "James McWhinney",
+   "Paul Kastick",
+   "Michael Hyde",
+   "Richard Campbell",
+   "Reggie Griffin",
+   "Daniel Lopilato",
+   "Andre Sias",
+   "Luis Castillo",
+   "Jakob McWhinney",
+   "Michael Ortiz",
+   "Audley Chisholm"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Reggae band (of 'Baby, I Love Your Way' fame). In the orbit through Kino McQueeney's guest vocal session for The Current at the studio (Oct 2026). Stub record created 2026-11-21 so the session edge resolves. FULL PASS 2026-11-21: Name-spelling clarification for the registry's session guest: Ronnie King's Oct 2026 post names 'Kino McQueeney from the band Big Mountain' recording vocals for The Curre",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2027-01-15",
+    "type": "upcoming",
+    "detail": "Wavz Beach Club, Negril, Jamaica",
+    "source": "orbit shows.json"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "fistful-of-leaves": {
+  "name": "Fistful of Leaves",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Christian Erik",
+   "Dan Parslow",
+   "David Murray",
+   "Paull Rubin",
+   "Marc Mann",
+   "Tony Brock"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Christian Erik Provensen's long-running project (self-titled album + The Edge of Moderna EP, 2008, (c) Christian Provensen; Born Into A Crazy World 2023; Morning Smile Mar 2025). Named by Anik 2026-11-21; folded in as pairing #184. IG handle not verified yet (@fistfulofleaves is a candidate only). Handle hunt round 2 (gap-fill 2026-11-21): @fistfulofleaves remains a CANDIDATE only \u2014 no source pair",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "The Sunspots": [
+     "Christian Erik"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "del-sol-music": {
+  "name": "Del Sol Music",
+  "art_id": null,
+  "handle": "delsol_music",
+  "members": [
+   "Isaac Benavidez",
+   "Corey De La Torre",
+   "Justin Saint Rose",
+   "Edwin Nu\u00f1ez",
+   "Chubbz Ramirez",
+   "Hugo Chavez"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "LA Latin reggae band. Verified worked-with in the 2026-11-13 batch-3 B lookup but never given a registry record until Anik named them again 2026-11-21 (pairing #185). Members not yet on file.",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "hook-um-records-inc": {
+  "name": "Hook Um Records Inc.",
+  "art_id": null,
+  "handle": "mr.hvndsome",
+  "members": [
+   "Anthony Christopher",
+   "Anthony Christopher Silvas",
+   "Cope",
+   "Phamiliar",
+   "Cobe Cobra"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "LA/San Pedro hip-hop label (Hookum Records) founded by Anthony Christopher (Mr. Hvndsome). Releases incl. Cope & Mr. Hvndsome's 'Downfall,' 'Only If You Care,' 'Let Your Guard Down,' 'This Path' (2026). DISTINCT from Hook Em Up Records (HB) \u2014 do not merge; Anik has not said they are the same. FULL PASS 2026-11-21: Mr. Hvndsome posts thank/tag @17thstreetrecording and @ronniekingofficial on THIS PA",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "stoney-eye-studios": {
+  "name": "Stoney Eye Studios",
+  "art_id": null,
+  "handle": null,
+  "members": [
+   "Josh Cardinali"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "San Diego reggae/dub studio and production brand of Josh Cardinali (pairing #188, 2026-11-21). Known for dub work with Scientist (Iration's Coastin' Dub EP remixes, 2021, with Stu Brooks) and as the studio Soultry Dubs' album points to. Ties to 17th Street run both ways: Cardinali guest-produced/remixed five songs on EACH of Roots of Mine's two 17th Street albums, and 'Stoney Eye' appears on Lewis",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "Roots of Mine": [
+     "Josh Cardinali"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "el-dub": {
+  "name": "El Dub",
+  "art_id": null,
+  "handle": "el.dub.music",
+  "members": [
+   "Lee Walsh",
+   "Lee Michael Walsh"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Solo dub artist. Act record created 2026-11-21 (named by Anik) for a tie documented since the 2026-11-13 track-link pass but never recorded in the registry. FULL PASS 2026-11-21: Corroboration of registry tie: 'Assumptions' video description \u2014 'Lewis Richards of 17th Street Recording studios for recording and producing the track', with Jamey Zeb Dekofsky drums and Quinn Carson trumpet/trombone; dr",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "drezza": {
+  "name": "Drezza",
+  "art_id": null,
+  "handle": "drezzaofficial",
+  "members": [],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Costa Mesa bass-music (dubstep/drumstep/DnB) producer \u2014 releases on Circus Records, Wakaan and Sleeveless Records (RA/SF Station event bios). Named into the orbit by Anik 2026-11-21; NO studio work documented in any source reviewed \u2014 orbit-only. Anik did a video for him and supplied his starting software setup (owner statement, 2026-11-21).",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "meet-me-at-the-pub": {
+  "name": "Meet Me At The Pub",
+  "art_id": null,
+  "handle": "meetmeatthepub",
+  "members": [
+   "Jeremy Parker",
+   "Mike Sullivan",
+   "Jack Carlos"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Venice Beach reggae/ska/punk trio, formed 1999/2000 (Jeremy, Sully, Jack); Malibu Inn Monday-night residency origin; self-titled album (2006, incl. a Japanese Pony Canyon release), Tall Can Wednesday (2009), Monday Night, Exclusive Trax; played the Tiki Bar in Costa Mesa (Oct 11, 2013). OWNER STATEMENT (Anik, 2026-11-21): 'they're a big client they got all the time' \u2014 a major recurring studio clie",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "stoke-club": {
+  "name": "Stoke Club",
+  "art_id": null,
+  "handle": "stokeclubband",
+  "members": [
+   "Nick Kallins",
+   "Costa Tzoy",
+   "Max Amiss",
+   "Eon Kounalakis",
+   "Nicholas Kallins"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Indie band. Named by Anik 2026-11-21; the location harvest already held their Jun 28, 2026 session carousel at the studio (DaJyoPLFMh_). FULL PASS 2026-11-21: 'Your Friends' RELEASED Nov 6, 2026 ('New single \u00b7 November 6, 2026', out now on all platforms) \u2014 the Jun 2026 studio-session single is out.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "doylestown": {
+  "name": "Doylestown",
+  "art_id": null,
+  "handle": "doylestownband",
+  "members": [
+   "Christian Doyle",
+   "Sam Doyle"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Brothers Christian and Sam Doyle (a third brother, David, is an LA bass player); debut album Long Gone \u2014 Americana/country/blues/rock; the name is a family-roots tribute (not the Pennsylvania town itself). Named into the orbit by Anik 2026-11-21; NO studio work documented in any source reviewed \u2014 orbit-only.",
+    "source": "orbit acts.json (catalog pass)"
+   },
+   {
+    "date": "2026-11-28",
+    "type": "follow",
+    "detail": "Follow attempted 2026-11-28; IG block \u2014 queued in daily drip / click list emailed to Anik",
+    "source": "follow audit 2026-11-28"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {},
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ },
+ "ghost-wav": {
+  "name": "GHOST.WAV",
+  "art_id": null,
+  "handle": "ghost.wav",
+  "members": [
+   "Nick Wimer",
+   "Will Lovell",
+   "Shawn Van Houten",
+   "Aaron Patterson",
+   "Mark LeBlanc Jr.",
+   "Jamey 'Zeb' Dekofsky",
+   "Wylie Jones",
+   "Sean Campbell",
+   "Taylor Kaufman"
+  ],
+  "milestones": [
+   {
+    "date": null,
+    "type": "studio_tie",
+    "detail": "Denver, CO reggae/rock/hip-hop band, formed 2021 (out of Project 432 players Wimer + LeBlanc). Singles 2022-23: Coast to Coast, The Fire, Picture This, Over The Top, Right Behind (five element-themed singles). Named by Anik 2026-11-21 as 'ghost.wav' \u2014 first passes missed it because the band styles it GHOST.WAV with the dot; NOT the NY 'Ghost Wav' genre project of oO5 Dynasty (different, do not mer",
+    "source": "orbit acts.json (catalog pass)"
+   }
+  ],
+  "connections": {
+   "sibling_acts_shared_members": {
+    "South Swell Syndicate": [
+     "Jamey 'Zeb' Dekofsky"
+    ]
+   },
+   "co_billed_with": [],
+   "worked_with": []
+  }
+ }
+}

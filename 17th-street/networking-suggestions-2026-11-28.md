@@ -1,0 +1,219 @@
+# Networking suggestions — first pass (2026-11-28)
+
+Computed from the orbit graph (shared members, shared bills) and the shows registry. Each suggestion names its evidence. Nothing here is sent or posted without Anik/Lewis direction.
+
+## Acts with upcoming shows (28) — amplification + intro candidates
+- **Ballyhoo!** — 2027-01-22, Old Rock House, St. Louis, MO
+- **Ballyhoo!** — 2027-01-22, Old Rock House (@oldrockhousestl), St Louis, MO
+- **Big Mountain** — 2027-01-15, Wavz Beach Club, Negril, Jamaica
+- **Burritos** — 2026-11-29, The Lighthouse, Huntington Beach, CA
+- **Burritos** — 2026-12-12, Private Event, Orange County, CA
+- **Common Kings** — 2027-01-09, Agua Caliente Casino Resort & Spa, Rancho Mirage, CA
+- **Common Kings** — 2027-01-30, Thunder Valley Casino Resort, Lincoln, CA
+- **Dirty Heads** — 2026-12-03, McMenamins Crystal Ballroom, Portland, OR
+- **Dirty Heads** — 2026-12-08, Aragon Ballroom, Chicago, IL
+- **Dubbest** — 2026-12-31, The Sound, Del Mar, CA
+- **Dubbest** — 2027-02-06, Garden Amp, Garden Grove, CA
+- **Fayuca** — 2026-12-12, KJ's Neighborhood Bar, Ventura, CA
+- **Fayuca** — 2026-12-13, The Venice West, Venice Beach, CA
+- **Fortunate Youth** — 2026-12-01, Fremont Country Club, Las Vegas, NV
+- **Fortunate Youth** — 2026-12-12, VOLTA — online virtual show (multi-view livestream), Online
+- **Headshine** — 2026-12-26, Barrelhouse Brewing, Fresno, CA
+- **Hirie** — 2027-03-14, Vinoy Park, St. Petersburg, FL, United States
+- **Iration** — 2026-12-04, Waikiki Shell, Honolulu, HI
+- **Iration** — 2026-12-05, Maui Arts & Cultural Center, Kahului, HI
+- **J Boog** — 2027-03-13, Vinoy Park, St. Petersburg, FL, United States
+- **KBong** — 2027-01-28, Da Playground, Maui, HI
+- **KBong** — 2027-01-29, Willie's, Big Island, HI
+- **Kash'd Out** — 2027-01-16, Key West Theater, Key West, FL
+- **Kash'd Out** — 2027-01-22, The Windmill Bar, Cruz Bay, U.S. Virgin Islands
+- **Kyle Smith** — 2026-11-29, venue TBA, St. Petersburg, FL
+- **Kyle Smith** — 2026-12-02, venue TBA, Key West, FL
+- **Long Beach Dub Allstars** — 2026-12-10, The Holding Company, San Diego, CA
+- **Long Beach Dub Allstars** — 2026-12-11, Deep End Live, Redondo Beach, CA
+- **Pepper** — 2027-01-15, The UC Theatre, Berkeley, CA
+- **Pepper** — 2027-01-16, House of Blues Anaheim, Anaheim, CA
+- **Rebelution** — 2027-03-11, Vinoy Park, St. Petersburg, FL, United States
+- **Rebelution** — 2027-04-02, Tempe Beach Park, Tempe, AZ, United States
+- **Slightly Stoopid** — 2026-12-08, Aragon Ballroom, Chicago, IL
+- **Slightly Stoopid** — 2026-12-11, Desert Diamond Arena, Glendale, AZ
+- **Stick Figure** — 2027-01-09, Hard Rock Hotel Riviera Maya, Riviera Maya (Maya Riviera), Mexico
+- **Stick Figure** — 2027-01-10, Closer to the Sun — Hard Rock Hotel Riviera Maya, Solidaridad, Mexico
+- **The Green** — 2027-01-30, The Venue at Thunder Valley Casino Resort, Lincoln, CA, United States
+- **The Green** — 2027-02-27, LEOPALACE RESORT GUAM, Yona, Guam
+- **The Resinators** — 2026-12-19, Winstons OB, San Diego, CA
+- **The Tones** — 2026-12-16, The Holding Company, Ocean Beach, San Diego, CA
+- **Through The Roots** — 2026-12-10, The Harp, Ocean Beach, CA
+- **Through The Roots** — 2027-01-30, Thunder Valley Casino Resort, Lincoln, CA
+- **Tomorrow's Bad Seeds** — 2026-12-05, Tiki Bar, Costa Mesa, CA
+- **Tomorrow's Bad Seeds** — 2027-02-05, Garden Amp, Garden Grove, CA
+- **Tropidelic** — 2027-01-22, Electric City, Buffalo, NY
+- **Tropidelic** — 2027-01-27, Lincoln Theatre, Raleigh, NC
+- **Tunnel Vision** — 2027-02-05, Garden Amp, Garden Grove, CA
+- **Wheeland Brothers** — 2026-12-31, Foxy's, Jost Van Dyke, British Virgin Islands
+- **Wheeland Brothers** — 2027-04-02, Fort Lauderdale Beach Park, Fort Lauderdale, FL
+
+## Connection suggestions (163)
+- **Common Kings ↔ Fortunate Youth** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Common Kings ↔ J Boog** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Common Kings ↔ Pepper** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Common Kings ↔ Rebelution** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Common Kings ↔ Slightly Stoopid** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Common Kings ↔ Stick Figure** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Common Kings ↔ Through The Roots** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Dirty Heads ↔ Slightly Stoopid** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Fortunate Youth ↔ KBong** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Fortunate Youth ↔ Through The Roots** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Iration ↔ Kash'd Out** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Iration ↔ Stick Figure** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **J Boog ↔ Stick Figure** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **KBong ↔ KBong & Johnny Cosmic** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Pepper ↔ Rebelution** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Rebelution ↔ Slightly Stoopid** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Slightly Stoopid ↔ Stick Figure** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Tomorrow's Bad Seeds ↔ Tunnel Vision** (co-billed): Already share bills — suggest a reciprocal story/post swap on their next shared date.
+- **Arise Roots ↔ Costa Concentrates** (shared-member): Shares Karim Israel — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ Core 10** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ Lifeline HB** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ One Draw** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ Philieano** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ South Swell Syndicate** (shared-member): Shares Lewis Richards, Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ Stone Ave Revue** (shared-member): Shares Lewis Richards, Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ Stone Wing** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ The Outriders** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Buddy Princeton and the Incorruptibles ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Cali Conscious** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Fluid Foundation** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Happy Tank** (shared-member): Shares Alex Vo — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Long Beach Dub Allstars** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Low Budget** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Philieano** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Rebel Shakedown** (shared-member): Shares Casey Sullivan — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Roots of Mine** (shared-member): Shares Adrian Olmos — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Seedless** (shared-member): Shares Casey Sullivan, Shay Pino — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ South Swell Syndicate** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ The Outriders** (shared-member): Shares Adrian Olmos, Alex Vo — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Burritos ↔ White Glove Service** (shared-member): Shares Casey Sullivan — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ Fluid Foundation** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ Long Beach Dub Allstars** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ Low Budget** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ Philieano** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ South Swell Syndicate** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ The Originalites** (shared-member): Shares Daniel Tello, Michael Belk — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ Tunnel Vision** (shared-member): Shares Jason Sandoval — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Cali Conscious ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Capital Dub ↔ Doah's Daydream** (shared-member): Shares Doah, Doah Lee — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Core 10 ↔ Lifeline HB** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Core 10 ↔ South Swell Syndicate** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Core 10 ↔ Stone Ave Revue** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Costa Concentrates ↔ Fluid Foundation** (shared-member): Shares Marlon Asher — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Costa Concentrates ↔ Long Beach Dub Allstars** (shared-member): Shares Opie Ortiz — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Dave Powell ↔ Fighting Smokey Joe** (shared-member): Shares Dave Powell, Monica Thiede — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Dubbest ↔ Jahtiva** (shared-member): Shares Cory Mahoney — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Ease Up ↔ Hazmatt** (shared-member): Shares Darryl Brown — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Ease Up ↔ Tomorrow's Bad Seeds** (shared-member): Shares Justin Iannelli, Rico De Gallo — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fistful of Leaves ↔ The Sunspots** (shared-member): Shares Christian Erik — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Iration** (shared-member): Shares Micah Brown — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Long Beach Dub Allstars** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Low Budget** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Natural Vibrations** (shared-member): Shares Tony Saenz — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Papafish** (shared-member): Shares Nick Papageorge — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Philieano** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Slightly Stoopid** (shared-member): Shares Kyle McDonald — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ South Swell Syndicate** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Stick Figure** (shared-member): Shares Kevin Offitzer — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Stone Ave Revue** (shared-member): Shares Micah Brown — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fluid Foundation ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fortunate Youth ↔ Hirie** (shared-member): Shares Joey Muraoka — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fortunate Youth ↔ Rebel Shakedown** (shared-member): Shares Travis Walpole — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Fortunate Youth ↔ Seedless** (shared-member): Shares Travis Walpole — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **GHOST.WAV ↔ South Swell Syndicate** (shared-member): Shares Jamey 'Zeb' Dekofsky — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Happy Tank ↔ Jelly of the Month Club** (shared-member): Shares Adrian Young, James Kee, Todd Forman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Happy Tank ↔ Long Beach Dub Allstars** (shared-member): Shares Todd Forman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Happy Tank ↔ Sublime with Rome** (shared-member): Shares Todd Forman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Happy Tank ↔ The Outriders** (shared-member): Shares Alex Vo — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Headshine ↔ Rebel Shakedown** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Headshine ↔ Roots of Mine** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Headshine ↔ South Swell Syndicate** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Headshine ↔ The Goodies** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Headshine ↔ The Sunspots** (shared-member): Shares Jamey Dekofsky — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Herb N' Life ↔ The Vera Groove** (shared-member): Shares Johnny Maurer — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Hi Roots ↔ Thicker Than Thieves** (shared-member): Shares Bucky Springmeier — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Iration ↔ Stone Ave Revue** (shared-member): Shares Micah Brown — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **JDQ ↔ Stone Ave Revue** (shared-member): Shares Justin Quinn — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Jelly of the Month Club ↔ Long Beach Dub Allstars** (shared-member): Shares Bud Gaugh, Todd Forman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Jelly of the Month Club ↔ Stone Wing** (shared-member): Shares Bud Gaugh — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Jelly of the Month Club ↔ Sublime with Rome** (shared-member): Shares Bud Gaugh, Todd Forman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Jelly of the Month Club ↔ Zen Robbi** (shared-member): Shares Mic De La Torre, Scott Wittenberg — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Jet West ↔ Project Out of Bounds** (shared-member): Shares Jack Taylor — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **KBong ↔ Stick Figure** (shared-member): Shares Johnny Cosmic, KBong — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **LeFroy ↔ Zen Robbi** (shared-member): Shares Scotty Boy — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Lifeline HB ↔ South Swell Syndicate** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Lifeline HB ↔ Stone Ave Revue** (shared-member): Shares Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ Low Budget** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ Philieano** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ Shortbus** (shared-member): Shares Eric Wilson, RAS-1 — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ South Swell Syndicate** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ Stone Wing** (shared-member): Shares Bud Gaugh, Eric Wilson — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ Sublime with Rome** (shared-member): Shares Bud Gaugh, Eric Wilson, Todd Forman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Long Beach Dub Allstars ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Low Budget ↔ Philieano** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Low Budget ↔ South Swell Syndicate** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Low Budget ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Mike Pinto ↔ Natural Vibrations** (shared-member): Shares Max O'Leary — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Mystic Roots ↔ Thrive** (shared-member): Shares Scott Schipper — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Natural Vibrations ↔ Through The Roots** (shared-member): Shares Ekona Ravey — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Ojo de Buey ↔ Thicker Than Thieves** (shared-member): Shares Victor Rojas — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ Philieano** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ South Swell Syndicate** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ Stone Ave Revue** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ Stone Wing** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ The Originalites** (shared-member): Shares Tim Frankeny — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ The Outriders** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **One Draw ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Pawn Shop Kings ↔ The Side Deal** (shared-member): Shares Joel Owen, Scott Owen — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Phat Reggae Dub Status ↔ Rebel Shakedown** (shared-member): Shares Josh Ullrich — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Philieano ↔ South Swell Syndicate** (shared-member): Shares Ian Foreman, Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Philieano ↔ Stone Ave Revue** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Philieano ↔ Stone Wing** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Philieano ↔ The Outriders** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Philieano ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Philieano ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebel Shakedown ↔ Roots of Mine** (shared-member): Shares Dan Kujat, John Landry, Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebel Shakedown ↔ Seedless** (shared-member): Shares Casey Sullivan, Matt Liufau, Travis Walpole — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebel Shakedown ↔ South Swell Syndicate** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebel Shakedown ↔ The Goodies** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebel Shakedown ↔ White Glove Service** (shared-member): Shares Casey Sullivan — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebelution ↔ Sono Vero** (shared-member): Shares Eric Hirschhorn — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebelution ↔ South Swell Syndicate** (shared-member): Shares Eric Hirschhorn — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Rebelution ↔ The Goodies** (shared-member): Shares Eric Hirschhorn — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Roots of Mine ↔ South Swell Syndicate** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Roots of Mine ↔ Stoney Eye Studios** (shared-member): Shares Josh Cardinali — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Roots of Mine ↔ The Goodies** (shared-member): Shares Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Roots of Mine ↔ The Outriders** (shared-member): Shares Adrian Olmos — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Ryan Heflin ↔ South Swell Syndicate** (shared-member): Shares Christopher Tinoco — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Ryan Heflin ↔ Wheeland Brothers** (shared-member): Shares Marcus Agundes — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Seedless ↔ Stone Ave Revue** (shared-member): Shares Juan Rios — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Seedless ↔ White Glove Service** (shared-member): Shares Casey Sullivan — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Shortbus ↔ Slightly Stoopid** (shared-member): Shares Kelly Vargas — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Shortbus ↔ Stone Wing** (shared-member): Shares Eric Wilson — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Shortbus ↔ Sublime with Rome** (shared-member): Shares Eric Wilson — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Slaves to Humanity ↔ The Side Deal** (shared-member): Shares Charles Colin — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Sono Vero ↔ South Swell Syndicate** (shared-member): Shares Eric Hirschhorn — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Sono Vero ↔ The Goodies** (shared-member): Shares Eric Hirschhorn — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Sono Vero ↔ The Outriders** (shared-member): Shares Anthony Kochis — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **South Swell Syndicate ↔ Stone Ave Revue** (shared-member): Shares Lewis Richards, Ronnie King — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **South Swell Syndicate ↔ Stone Wing** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **South Swell Syndicate ↔ The Goodies** (shared-member): Shares Cade Gotthardt, Eric Hirschhorn, Nick Sabia — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **South Swell Syndicate ↔ The Outriders** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **South Swell Syndicate ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **South Swell Syndicate ↔ Wheeland Brothers** (shared-member): Shares Ian Foreman — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Stone Ave Revue ↔ Stone Wing** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Stone Ave Revue ↔ The Outriders** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Stone Ave Revue ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Stone Wing ↔ Sublime with Rome** (shared-member): Shares Bud Gaugh, Eric Wilson — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Stone Wing ↔ The Outriders** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Stone Wing ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **The Outriders ↔ The Sunspots** (shared-member): Shares Lewis Richards — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
+- **Thicker Than Thieves ↔ Through The Roots** (shared-member): Shares Corrick Watson — natural intro/co-bill: cross-promo each other's next show or release; a shared member carries the intro.
