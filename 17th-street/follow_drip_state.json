@@ -1,0 +1,543 @@
+{
+ "account_id": "17841400609870434",
+ "created": "2026-11-28",
+ "total": 86,
+ "confirmed_followed": [
+  "rumbleking",
+  "17thstreetdubposse",
+  "2mexla",
+  "80proofmusic",
+  "audiomech",
+  "capital_dub_"
+ ],
+ "queue": [
+  {
+   "handle": "17thstreetdubposse",
+   "user_id": "17841474907123019",
+   "for": "17th Street Dub Posse",
+   "kind": "act"
+  },
+  {
+   "handle": "2mexla",
+   "user_id": "17841465198076684",
+   "for": "2Mex",
+   "kind": "person"
+  },
+  {
+   "handle": "80proofmusic",
+   "user_id": "17841457324391056",
+   "for": "80 Proof",
+   "kind": "act"
+  },
+  {
+   "handle": "audiomech",
+   "user_id": "17841402110157778",
+   "for": "Los Domingueros",
+   "kind": "act"
+  },
+  {
+   "handle": "ballyhoorocks",
+   "user_id": "17841401590212996",
+   "for": "Ballyhoo!",
+   "kind": "act"
+  },
+  {
+   "handle": "big_ben714",
+   "user_id": "17841400792540741",
+   "for": "Capital Dub",
+   "kind": "act"
+  },
+  {
+   "handle": "boyschoirkenya",
+   "user_id": "17841401477329099",
+   "for": "Kenyan Boys Choir",
+   "kind": "act"
+  },
+  {
+   "handle": "calvin.canha",
+   "user_id": "17841400381450188",
+   "for": "Calvin Canha",
+   "kind": "person"
+  },
+  {
+   "handle": "capital_dub_",
+   "user_id": "17841405897128997",
+   "for": "Capital Dub",
+   "kind": "act"
+  },
+  {
+   "handle": "chefspecialmusic",
+   "user_id": "17841400188855804",
+   "for": "Chef'Special",
+   "kind": "act"
+  },
+  {
+   "handle": "conkarah",
+   "user_id": "17841400771995756",
+   "for": "Conkarah",
+   "kind": "act"
+  },
+  {
+   "handle": "dankujat",
+   "user_id": "17841407223822844",
+   "for": "Dan Kujat",
+   "kind": "person"
+  },
+  {
+   "handle": "davevpowell",
+   "user_id": "17841401456655286",
+   "for": "Dave Powell",
+   "kind": "act"
+  },
+  {
+   "handle": "doahsdaydream",
+   "user_id": "17841407573904890",
+   "for": "Doah's Daydream",
+   "kind": "act"
+  },
+  {
+   "handle": "doylestownband",
+   "user_id": "17841458481898968",
+   "for": "Doylestown",
+   "kind": "act"
+  },
+  {
+   "handle": "earthstrong506",
+   "user_id": "17841413967319819",
+   "for": "Earthstrong",
+   "kind": "act"
+  },
+  {
+   "handle": "ehawkins21",
+   "user_id": "17841400428370092",
+   "for": "Evan Hawkins",
+   "kind": "person"
+  },
+  {
+   "handle": "el.dub.music",
+   "user_id": "17841402992179079",
+   "for": "El Dub",
+   "kind": "act"
+  },
+  {
+   "handle": "elatedtheband",
+   "user_id": "17841468074435227",
+   "for": "Elated",
+   "kind": "act"
+  },
+  {
+   "handle": "erinzindleandtheragbirds",
+   "user_id": "17841401460373727",
+   "for": "The Ragbirds",
+   "kind": "act"
+  },
+  {
+   "handle": "freestylefellowship",
+   "user_id": "17841402124656024",
+   "for": "Freestyle Fellowship",
+   "kind": "act"
+  },
+  {
+   "handle": "ginoelorie",
+   "user_id": "17841408284960808",
+   "for": "Landon Elorie",
+   "kind": "person"
+  },
+  {
+   "handle": "hazmattmusic",
+   "user_id": "17841400785853485",
+   "for": "Hazmatt",
+   "kind": "act"
+  },
+  {
+   "handle": "herbnlife",
+   "user_id": "17841400198690545",
+   "for": "Herb N' Life",
+   "kind": "act"
+  },
+  {
+   "handle": "howispangler",
+   "user_id": "17841401498260139",
+   "for": "Howi Spangler",
+   "kind": "person"
+  },
+  {
+   "handle": "jahtivareggae",
+   "user_id": "17841464136778670",
+   "for": "Jahtiva",
+   "kind": "act"
+  },
+  {
+   "handle": "jimmycliff",
+   "user_id": "17841407181918492",
+   "for": "Jimmy Cliff",
+   "kind": "person"
+  },
+  {
+   "handle": "jimmydjembe",
+   "user_id": "17841400144822457",
+   "for": "Vibestrong",
+   "kind": "act"
+  },
+  {
+   "handle": "john_wedner",
+   "user_id": "17841400060474158",
+   "for": "Shakamon",
+   "kind": "act"
+  },
+  {
+   "handle": "johnnycosmic",
+   "user_id": "17841400662552972",
+   "for": "Johnny Cosmic",
+   "kind": "person"
+  },
+  {
+   "handle": "lawlbc",
+   "user_id": "17841400603317782",
+   "for": "LAW",
+   "kind": "act"
+  },
+  {
+   "handle": "lefroyofficial",
+   "user_id": "17841405904112251",
+   "for": "LeFroy",
+   "kind": "act"
+  },
+  {
+   "handle": "lifelinehb",
+   "user_id": "17841400385235203",
+   "for": "Lifeline HB",
+   "kind": "act"
+  },
+  {
+   "handle": "longbeachduballstars",
+   "user_id": "17841404428335297",
+   "for": "Long Beach Dub Allstars",
+   "kind": "act"
+  },
+  {
+   "handle": "losdominguerosband",
+   "user_id": "17841449849665341",
+   "for": "Los Domingueros",
+   "kind": "act"
+  },
+  {
+   "handle": "lowbudgetlive",
+   "user_id": "17841400998764601",
+   "for": "Low Budget",
+   "kind": "act"
+  },
+  {
+   "handle": "majoinsuasti",
+   "user_id": "17841407091101430",
+   "for": "Mar\u00eda Jos\u00e9 Insuasti Ferreira",
+   "kind": "person"
+  },
+  {
+   "handle": "marcusagundez",
+   "user_id": "17841400536490803",
+   "for": "Marcus Agundes",
+   "kind": "person"
+  },
+  {
+   "handle": "mi_cabron",
+   "user_id": "17841413194994649",
+   "for": "Micah Brown",
+   "kind": "person"
+  },
+  {
+   "handle": "mixmobmusic",
+   "user_id": "17841405421686787",
+   "for": "Mix Mob",
+   "kind": "act"
+  },
+  {
+   "handle": "mr.hvndsome",
+   "user_id": "17841401333952853",
+   "for": "Hook Um Records Inc.",
+   "kind": "act"
+  },
+  {
+   "handle": "mrmarlonasher",
+   "user_id": "17841401146126778",
+   "for": "Marlon Asher",
+   "kind": "person"
+  },
+  {
+   "handle": "murphykarges",
+   "user_id": "17841401588530011",
+   "for": "Murphy Karges",
+   "kind": "person"
+  },
+  {
+   "handle": "my_rucaband",
+   "user_id": "17841407286631922",
+   "for": "My Ruca",
+   "kind": "act"
+  },
+  {
+   "handle": "mysticrootsband",
+   "user_id": "17841401503573445",
+   "for": "Mystic Roots",
+   "kind": "act"
+  },
+  {
+   "handle": "ojodebuey",
+   "user_id": "17841400763472765",
+   "for": "Ojo de Buey",
+   "kind": "act"
+  },
+  {
+   "handle": "onedrawmusic",
+   "user_id": "17841429912863685",
+   "for": "One Draw",
+   "kind": "act"
+  },
+  {
+   "handle": "pacificdub",
+   "user_id": "17841400789150465",
+   "for": "Pacific Dub",
+   "kind": "act"
+  },
+  {
+   "handle": "pawnshopkings",
+   "user_id": "17841400749880333",
+   "for": "Pawn Shop Kings",
+   "kind": "act"
+  },
+  {
+   "handle": "philsimpkin",
+   "user_id": "17841400195334170",
+   "for": "Phil Simpkin",
+   "kind": "person"
+  },
+  {
+   "handle": "products.band",
+   "user_id": "17841407254449196",
+   "for": "Product The Band",
+   "kind": "act"
+  },
+  {
+   "handle": "projectoutofbounds",
+   "user_id": "17841400428463868",
+   "for": "Project Out of Bounds",
+   "kind": "act"
+  },
+  {
+   "handle": "riceandbeans.band",
+   "user_id": "17841417726223597",
+   "for": "Lifeline HB",
+   "kind": "act"
+  },
+  {
+   "handle": "robertjonandthewreck",
+   "user_id": "17841401475614535",
+   "for": "Robert Jon & The Wreck",
+   "kind": "act"
+  },
+  {
+   "handle": "rumbleking",
+   "user_id": "17841400550022861",
+   "for": "Rumble King",
+   "kind": "act"
+  },
+  {
+   "handle": "ryanheflinmusic",
+   "user_id": "17841406181420390",
+   "for": "Ryan Heflin",
+   "kind": "act"
+  },
+  {
+   "handle": "shakamonofficial",
+   "user_id": "17841402344029133",
+   "for": "Shakamon",
+   "kind": "act"
+  },
+  {
+   "handle": "simpkinproject",
+   "user_id": "17841401612023070",
+   "for": "Simpkin Project",
+   "kind": "act"
+  },
+  {
+   "handle": "sonovero",
+   "user_id": "17841400771124397",
+   "for": "Sono Vero",
+   "kind": "act"
+  },
+  {
+   "handle": "soultrydubs",
+   "user_id": "17841401339550704",
+   "for": "Soultry Dubs",
+   "kind": "act"
+  },
+  {
+   "handle": "southswellsyndicate",
+   "user_id": "17841465970043163",
+   "for": "South Swell Syndicate",
+   "kind": "act"
+  },
+  {
+   "handle": "stokeclubband",
+   "user_id": "17841480566930279",
+   "for": "Stoke Club",
+   "kind": "act"
+  },
+  {
+   "handle": "stonewing",
+   "user_id": "17841400175590048",
+   "for": "Stone Wing",
+   "kind": "act"
+  },
+  {
+   "handle": "sunspotssoul",
+   "user_id": "17841447505037928",
+   "for": "The Sunspots",
+   "kind": "act"
+  },
+  {
+   "handle": "surfontesdrumpeter",
+   "user_id": "17841400593546277",
+   "for": "Tim Frankeny",
+   "kind": "person"
+  },
+  {
+   "handle": "swinginjohnny",
+   "user_id": "17841400079714404",
+   "for": "Swingin' Johnny",
+   "kind": "act"
+  },
+  {
+   "handle": "thebadneighborss",
+   "user_id": "17841453911142562",
+   "for": "Bad Neighborz",
+   "kind": "act"
+  },
+  {
+   "handle": "thecurrentcoachellavalley",
+   "user_id": "17841416223257095",
+   "for": "The Current",
+   "kind": "act"
+  },
+  {
+   "handle": "theerapscallions",
+   "user_id": "17841459797063076",
+   "for": "RapScallions",
+   "kind": "act"
+  },
+  {
+   "handle": "thegoodiesmusic_",
+   "user_id": "17841402136009163",
+   "for": "The Goodies",
+   "kind": "act"
+  },
+  {
+   "handle": "thegreen808",
+   "user_id": "17841400863100225",
+   "for": "The Green",
+   "kind": "act"
+  },
+  {
+   "handle": "theresinatorsmusic",
+   "user_id": "17841402097456087",
+   "for": "The Resinators",
+   "kind": "act"
+  },
+  {
+   "handle": "thesidedeal",
+   "user_id": "17841407650234212",
+   "for": "The Side Deal",
+   "kind": "act"
+  },
+  {
+   "handle": "thesoundcouncil",
+   "user_id": "",
+   "for": "The Sound Council",
+   "kind": "act"
+  },
+  {
+   "handle": "theveragroove",
+   "user_id": "17841401041570427",
+   "for": "The Vera Groove",
+   "kind": "act"
+  },
+  {
+   "handle": "thrivetheband",
+   "user_id": "17841400383490396",
+   "for": "Thrive",
+   "kind": "act"
+  },
+  {
+   "handle": "trudipallass",
+   "user_id": "17841457604401746",
+   "for": "Trudi Pallass",
+   "kind": "person"
+  },
+  {
+   "handle": "tudamaxkim",
+   "user_id": "17841435865391566",
+   "for": "Heemok Kim",
+   "kind": "person"
+  },
+  {
+   "handle": "tunnelvisionsc",
+   "user_id": "17841400122945281",
+   "for": "Tunnel Vision",
+   "kind": "act"
+  },
+  {
+   "handle": "vibestrongmusic",
+   "user_id": "17841402103454765",
+   "for": "Vibestrong",
+   "kind": "act"
+  },
+  {
+   "handle": "villebillies",
+   "user_id": "17841400581704695",
+   "for": "Villebillies",
+   "kind": "act"
+  },
+  {
+   "handle": "wgsmusic",
+   "user_id": "17841401153804922",
+   "for": "White Glove Service",
+   "kind": "act"
+  },
+  {
+   "handle": "wmmband",
+   "user_id": "17841459151020558",
+   "for": "Slaves to Humanity",
+   "kind": "act"
+  },
+  {
+   "handle": "xmikelongx",
+   "user_id": "17841400718590163",
+   "for": "Mike Long",
+   "kind": "person"
+  },
+  {
+   "handle": "yayomoralesofficial",
+   "user_id": "17841411303330442",
+   "for": "Yayo Morales",
+   "kind": "person"
+  },
+  {
+   "handle": "zgoodie__",
+   "user_id": "17841401235552991",
+   "for": "Zan",
+   "kind": "person"
+  }
+ ],
+ "done": [
+  {
+   "handle": "thecurrentcoachellavalley",
+   "date": "2026-11-28",
+   "via": "batch-verified-by-snapshot"
+  },
+  {
+   "handle": "theveragroove",
+   "date": "2026-11-28",
+   "via": "batch-verified-by-snapshot"
+  }
+ ]
+}
