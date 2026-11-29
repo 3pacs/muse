@@ -12,30 +12,6 @@
  ],
  "queue": [
   {
-   "handle": "17thstreetdubposse",
-   "user_id": "17841474907123019",
-   "for": "17th Street Dub Posse",
-   "kind": "act"
-  },
-  {
-   "handle": "2mexla",
-   "user_id": "17841465198076684",
-   "for": "2Mex",
-   "kind": "person"
-  },
-  {
-   "handle": "80proofmusic",
-   "user_id": "17841457324391056",
-   "for": "80 Proof",
-   "kind": "act"
-  },
-  {
-   "handle": "audiomech",
-   "user_id": "17841402110157778",
-   "for": "Los Domingueros",
-   "kind": "act"
-  },
-  {
    "handle": "ballyhoorocks",
    "user_id": "17841401590212996",
    "for": "Ballyhoo!",
@@ -60,12 +36,6 @@
    "kind": "person"
   },
   {
-   "handle": "capital_dub_",
-   "user_id": "17841405897128997",
-   "for": "Capital Dub",
-   "kind": "act"
-  },
-  {
    "handle": "chefspecialmusic",
    "user_id": "17841400188855804",
    "for": "Chef'Special",
@@ -82,12 +52,6 @@
    "user_id": "17841407223822844",
    "for": "Dan Kujat",
    "kind": "person"
-  },
-  {
-   "handle": "davevpowell",
-   "user_id": "17841401456655286",
-   "for": "Dave Powell",
-   "kind": "act"
   },
   {
    "handle": "doahsdaydream",
@@ -336,12 +300,6 @@
    "kind": "act"
   },
   {
-   "handle": "rumbleking",
-   "user_id": "17841400550022861",
-   "for": "Rumble King",
-   "kind": "act"
-  },
-  {
    "handle": "ryanheflinmusic",
    "user_id": "17841406181420390",
    "for": "Ryan Heflin",
@@ -528,118 +486,6 @@
    "kind": "person"
   },
   {
-   "user_id": "17841471360386528",
-   "handle": "play_with_patty",
-   "for": "Tomorrow's Bad Seeds member Pat Salmon",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401076284679",
-   "handle": "kylecameron_og",
-   "for": "The Resinators member Kyle Cameron",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841400702574011",
-   "handle": "kevycameron",
-   "for": "The Resinators member Kevin Cameron",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401321564759",
-   "handle": "broccolibangs_drums",
-   "for": "The Resinators member Broc Sanders",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841400899550211",
-   "handle": "supahtroopah",
-   "for": "The Green member Zion Thompson",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401501774073",
-   "handle": "bimwala_",
-   "for": "The Green member Leslie Ludiazo",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841414363544034",
-   "handle": "bredrenjords",
-   "for": "The Green member Jordan Espinoza",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401848150081",
-   "handle": "kaiksbear",
-   "for": "The Green member Ikaika Antone",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841400093270207",
-   "handle": "shniiggz",
-   "for": "The Green member Caleb Keolanui",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401583940354",
-   "handle": "bw808",
-   "for": "The Green member Brad \"BW\" Watanabe",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841400625083781",
-   "handle": "p_dubz13",
-   "for": "Slightly Stoopid member Paul Wolstencroft",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841448565710921",
-   "handle": "whoholdsyoudown",
-   "for": "Slightly Stoopid member Miles Doughty",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841400865639809",
-   "handle": "delasaxmusic",
-   "for": "Slightly Stoopid member Daniel Delacruz",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401819256382",
-   "handle": "danolancelot",
-   "for": "Slightly Stoopid member Dan Lancelot",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841401917903543",
-   "handle": "andy.geib",
-   "for": "Slightly Stoopid member Andy Geib",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
-   "user_id": "17841427054722705",
-   "handle": "mattvelasquezmusic",
-   "for": "Rebelution member Matt Velasquez",
-   "kind": "person",
-   "via": "scout-2026-11-29"
-  },
-  {
    "user_id": "17841401179210279",
    "handle": "marleydwilliams",
    "for": "Rebelution member Marley D. Williams",
@@ -661,30 +507,9 @@
    "via": "scout-2026-11-29"
   },
   {
-   "user_id": "17841401927988236",
-   "handle": "kaleowassman",
-   "for": "Pepper member Kaleo Wassman",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841401840768627",
-   "handle": "bretbollinger",
-   "for": "Pepper member Bret Bollinger",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
    "user_id": "17841403045277148",
    "handle": "ras1music",
    "for": "Long Beach Dub Allstars member RAS-1",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841401786385603",
-   "handle": "rasmg_marshallgoodman",
-   "for": "Long Beach Dub Allstars member Marshall Goodman",
    "kind": "person",
    "via": "scout-batch3-2026-11-29"
   },
@@ -696,109 +521,53 @@
    "via": "scout-batch3-2026-11-29"
   },
   {
-   "user_id": "17841400428555875",
-   "handle": "manlikedevin",
-   "for": "Long Beach Dub Allstars member Devin Morrison",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841402916628011",
-   "handle": "scottybeatz805",
-   "for": "Kyle Smith member Scotty Beatz",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841407168277734",
-   "handle": "christmascheetah",
-   "for": "Kyle Smith member Chris Nishida",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841400651753239",
-   "handle": "mrmeadhall",
-   "for": "Kash'd Out member Marshall Hearne",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841401673936556",
-   "handle": "broeyjohawn",
-   "for": "Kash'd Out member Joey Brohawn",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841400157970388",
-   "handle": "j.hauserman",
-   "for": "Kash'd Out member Jackson Hauserman",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841400655143199",
-   "handle": "gregmakesmusic",
-   "for": "Kash'd Out member Greg Shields",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841416819050851",
-   "handle": "amacloops",
-   "for": "Kash'd Out member A-Mac",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841401260540416",
-   "handle": "caysonpeterson",
-   "for": "Iration member Cayson Peterson",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841401038035879",
-   "handle": "mattbenoitdrums",
-   "for": "Hirie member Matt Benoit",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841447384136191",
-   "handle": "tattoosbyhirie",
-   "for": "Hirie member Hirie",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841406811346893",
-   "handle": "doctorlifted",
-   "for": "Hirie member Daniel Rodriguez",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841400045185776",
-   "handle": "chrisdelcamino",
-   "for": "Hirie member Chris Del Camino",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
-   "user_id": "17841400713434823",
-   "handle": "dillingermusic",
-   "for": "Hirie member Blaine Dillinger",
-   "kind": "person",
-   "via": "scout-batch3-2026-11-29"
-  },
-  {
    "user_id": "17841400592805270",
    "handle": "bassmanflores",
    "for": "Hirie member Andy Flores",
    "kind": "person",
    "via": "scout-batch3-2026-11-29"
+  },
+  {
+   "user_id": "17841407539249311",
+   "handle": "ryanthaxterdubbest",
+   "for": "Dubbest member Ryan Thaxter",
+   "kind": "person",
+   "via": "scout-batch4-2026-11-29"
+  },
+  {
+   "user_id": "17841414490522356",
+   "handle": "cmahoneydubbest",
+   "for": "Dubbest member Cory Mahoney",
+   "kind": "person",
+   "via": "scout-batch4-2026-11-29"
+  },
+  {
+   "user_id": "17841408540104380",
+   "handle": "amackdub",
+   "for": "Dubbest member Andrew MacKenzie",
+   "kind": "person",
+   "via": "scout-batch4-2026-11-29"
+  },
+  {
+   "user_id": "17841400682500232",
+   "handle": "matisyahu",
+   "for": "Dirty Heads guest Matisyahu",
+   "kind": "person",
+   "via": "scout-batch4-2026-11-29"
+  },
+  {
+   "user_id": "17841400678480456",
+   "handle": "maestromarley",
+   "for": "Dirty Heads remote-mix Ky-Mani Marley",
+   "kind": "person",
+   "via": "scout-batch4-2026-11-29"
+  },
+  {
+   "user_id": "17841401650469448",
+   "handle": "richard_goofy_campbell",
+   "for": "Big Mountain member Richard Campbell",
+   "kind": "person",
+   "via": "scout-batch4-2026-11-29"
   }
  ],
  "done": [
@@ -1181,6 +950,206 @@
    "handle": "zgoodie__",
    "date": "2026-11-29",
    "via": "verified-by-snapshot (followed overnight, likely Anik manual clicks)"
+  },
+  {
+   "handle": "17thstreetdubposse",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "2mexla",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "80proofmusic",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "audiomech",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "capital_dub_",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "davevpowell",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "rumbleking",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "play_with_patty",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "kylecameron_og",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "kevycameron",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "broccolibangs_drums",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "supahtroopah",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "bimwala_",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "bredrenjords",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "kaiksbear",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "shniiggz",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "bw808",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "p_dubz13",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "whoholdsyoudown",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "delasaxmusic",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "danolancelot",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "andy.geib",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "mattvelasquezmusic",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "kaleowassman",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "bretbollinger",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "rasmg_marshallgoodman",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "manlikedevin",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "scottybeatz805",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "christmascheetah",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "mrmeadhall",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "broeyjohawn",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "j.hauserman",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "gregmakesmusic",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "amacloops",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "caysonpeterson",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "mattbenoitdrums",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "tattoosbyhirie",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "doctorlifted",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "chrisdelcamino",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
+  },
+  {
+   "handle": "dillingermusic",
+   "date": "2026-11-29",
+   "via": "verified-by-snapshot (Anik manual clicks, batches 2-3)"
   }
  ]
 }
